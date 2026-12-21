@@ -19,7 +19,7 @@ Archive of **122** watch face entries (**10 custom** + **112 stock**) for the **
 | 6 | <img src="custom/Krono_NeonPulse_01/preview.png" width="64" alt="Krono Neon Pulse" /> | **Krono Neon Pulse** | `Krono_NeonPulse_01` | Classic | 140 KB | [folder](custom/Krono_NeonPulse_01/) |
 | 7 | <img src="custom/Krono_Monolith_01/preview.png" width="64" alt="Krono Monolith" /> | **Krono Monolith** | `Krono_Monolith_01` | Classic | 122 KB | [folder](custom/Krono_Monolith_01/) |
 | 8 | <img src="custom/Krono_Abyss300_01/preview.png" width="64" alt="Krono Abyss 300" /> | **Krono Abyss 300** | `Krono_Abyss300_01` | Analog | 101 KB | [folder](custom/Krono_Abyss300_01/) |
-| 9 | <img src="custom/Krono_Terminal_01/preview.png" width="64" alt="Krono Terminal" /> | **Krono Terminal** | `Krono_Terminal_01` | Classic | 95 KB | [folder](custom/Krono_Terminal_01/) |
+| 9 | <img src="custom/Krono_Terminal_01/preview.png" width="64" alt="Krono Terminal" /> | **Krono Terminal** | `Krono_Terminal_01` | Classic | 116 KB | [folder](custom/Krono_Terminal_01/) |
 | 10 | <img src="custom/Krono_Eclipse_01/preview.png" width="64" alt="Krono Eclipse" /> | **Krono Eclipse** | `Krono_Eclipse_01` | Analog | 142 KB | [folder](custom/Krono_Eclipse_01/) |
 
 ## Stock Watch Faces (112)

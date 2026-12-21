@@ -132,7 +132,7 @@
     "name": "Krono Terminal",
     "fileName": "Krono_Terminal_01",
     "type": 1,
-    "packageSize": 95,
+    "packageSize": 116,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_Terminal_01",
@@ -140,7 +140,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 97874,
+    "zipBytes": 118840,
     "error": null
   },
   {
