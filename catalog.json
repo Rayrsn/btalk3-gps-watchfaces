@@ -6,11 +6,14 @@
     "type": 2,
     "packageSize": 197,
     "dialVersion": "1",
-    "folder": "113_Krono_Orbital_01",
+    "folder": "custom/Krono_Orbital_01",
     "hasZip": true,
     "hasPreview": true,
     "zipBytes": 228338,
-    "error": null
+    "error": null,
+    "category": "custom",
+    "zipFile": "Krono_Orbital_01.zip",
+    "author": "Krono"
   },
   {
     "id": 1848640470576324609,
@@ -19,11 +22,14 @@
     "type": 5,
     "packageSize": 300.0,
     "dialVersion": "1",
-    "folder": "001_photo",
+    "folder": "stock/001_photo",
     "hasZip": true,
     "hasPreview": false,
     "error": null,
-    "zipBytes": 61118
+    "zipBytes": 61118,
+    "category": "stock",
+    "zipFile": "photo.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1863932362759135233,
@@ -32,11 +38,14 @@
     "type": 6,
     "packageSize": 144.0,
     "dialVersion": "1",
-    "folder": "002_bymm_1023_03",
+    "folder": "stock/002_bymm_1023_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 140626
+    "zipBytes": 140626,
+    "category": "stock",
+    "zipFile": "bymm_1023_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1780064928551718914,
@@ -45,11 +54,14 @@
     "type": 1,
     "packageSize": 224.0,
     "dialVersion": "1",
-    "folder": "003_CW07B_0415_01",
+    "folder": "stock/003_CW07B_0415_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 309513
+    "zipBytes": 309513,
+    "category": "stock",
+    "zipFile": "CW07B_0415_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1826261363022155778,
@@ -58,11 +70,14 @@
     "type": 1,
     "packageSize": 512.0,
     "dialVersion": "1",
-    "folder": "004_CW06G_18701",
+    "folder": "stock/004_CW06G_18701",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 450124
+    "zipBytes": 450124,
+    "category": "stock",
+    "zipFile": "CW06G_18701.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1798638674958929922,
@@ -71,11 +86,14 @@
     "type": 1,
     "packageSize": 192.0,
     "dialVersion": "1",
-    "folder": "005_cw07_DA01_1",
+    "folder": "stock/005_cw07_DA01_1",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 194966
+    "zipBytes": 194966,
+    "category": "stock",
+    "zipFile": "cw07_DA01_1.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1798638674900209665,
@@ -84,11 +102,14 @@
     "type": 1,
     "packageSize": 192.0,
     "dialVersion": "2",
-    "folder": "006_cw07_DA02_1",
+    "folder": "stock/006_cw07_DA02_1",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 194819
+    "zipBytes": 194819,
+    "category": "stock",
+    "zipFile": "cw07_DA02_1.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1798638674837295106,
@@ -97,11 +118,14 @@
     "type": 1,
     "packageSize": 192.0,
     "dialVersion": "2",
-    "folder": "007_cw07_DA03_1",
+    "folder": "stock/007_cw07_DA03_1",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 195247
+    "zipBytes": 195247,
+    "category": "stock",
+    "zipFile": "cw07_DA03_1.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264974405251073,
@@ -110,11 +134,14 @@
     "type": 1,
     "packageSize": 416.0,
     "dialVersion": "1",
-    "folder": "008_Con061031_09",
+    "folder": "stock/008_Con061031_09",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 693018
+    "zipBytes": 693018,
+    "category": "stock",
+    "zipFile": "Con061031_09.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264974459777025,
@@ -123,11 +150,14 @@
     "type": 1,
     "packageSize": 448.0,
     "dialVersion": "1",
-    "folder": "009_Con061031_10",
+    "folder": "stock/009_Con061031_10",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 767464
+    "zipBytes": 767464,
+    "category": "stock",
+    "zipFile": "Con061031_10.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264974568828929,
@@ -136,11 +166,14 @@
     "type": 1,
     "packageSize": 384.0,
     "dialVersion": "1",
-    "folder": "010_Con061031_12",
+    "folder": "stock/010_Con061031_12",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 630863
+    "zipBytes": 630863,
+    "category": "stock",
+    "zipFile": "Con061031_12.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264974271033345,
@@ -149,11 +182,14 @@
     "type": 1,
     "packageSize": 416.0,
     "dialVersion": "1",
-    "folder": "011_Con061031_07",
+    "folder": "stock/011_Con061031_07",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 691556
+    "zipBytes": 691556,
+    "category": "stock",
+    "zipFile": "Con061031_07.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264974338142209,
@@ -162,11 +198,14 @@
     "type": 1,
     "packageSize": 448.0,
     "dialVersion": "1",
-    "folder": "012_Con061031_08",
+    "folder": "stock/012_Con061031_08",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 726696
+    "zipBytes": 726696,
+    "category": "stock",
+    "zipFile": "Con061031_08.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264974514302978,
@@ -175,11 +214,14 @@
     "type": 1,
     "packageSize": 416.0,
     "dialVersion": "1",
-    "folder": "013_Con061031_11",
+    "folder": "stock/013_Con061031_11",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 729275
+    "zipBytes": 729275,
+    "category": "stock",
+    "zipFile": "Con061031_11.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264974191341569,
@@ -188,11 +230,14 @@
     "type": 1,
     "packageSize": 448.0,
     "dialVersion": "1",
-    "folder": "014_Con061031_06",
+    "folder": "stock/014_Con061031_06",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 780021
+    "zipBytes": 780021,
+    "category": "stock",
+    "zipFile": "Con061031_06.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264973125988353,
@@ -201,11 +246,14 @@
     "type": 1,
     "packageSize": 416.0,
     "dialVersion": "1",
-    "folder": "015_Con061031_01",
+    "folder": "stock/015_Con061031_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 703631
+    "zipBytes": 703631,
+    "category": "stock",
+    "zipFile": "Con061031_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264973625110530,
@@ -214,11 +262,14 @@
     "type": 1,
     "packageSize": 448.0,
     "dialVersion": "1",
-    "folder": "016_Con061031_02",
+    "folder": "stock/016_Con061031_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 739716
+    "zipBytes": 739716,
+    "category": "stock",
+    "zipFile": "Con061031_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264973771911169,
@@ -227,11 +278,14 @@
     "type": 1,
     "packageSize": 448.0,
     "dialVersion": "1",
-    "folder": "017_Con061031_03",
+    "folder": "stock/017_Con061031_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 757568
+    "zipBytes": 757568,
+    "category": "stock",
+    "zipFile": "Con061031_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264973998403585,
@@ -240,11 +294,14 @@
     "type": 1,
     "packageSize": 448.0,
     "dialVersion": "1",
-    "folder": "018_Con061031_04",
+    "folder": "stock/018_Con061031_04",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 732312
+    "zipBytes": 732312,
+    "category": "stock",
+    "zipFile": "Con061031_04.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264974103261185,
@@ -253,11 +310,14 @@
     "type": 1,
     "packageSize": 384.0,
     "dialVersion": "1",
-    "folder": "019_Con061031_05",
+    "folder": "stock/019_Con061031_05",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 648871
+    "zipBytes": 648871,
+    "category": "stock",
+    "zipFile": "Con061031_05.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734830200590536705,
@@ -266,11 +326,14 @@
     "type": 2,
     "packageSize": 306.0,
     "dialVersion": "2",
-    "folder": "020_Cla06_1208_28",
+    "folder": "stock/020_Cla06_1208_28",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 505600
+    "zipBytes": 505600,
+    "category": "stock",
+    "zipFile": "Cla06_1208_28.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734830200619896833,
@@ -279,11 +342,14 @@
     "type": 2,
     "packageSize": 310.0,
     "dialVersion": "2",
-    "folder": "021_Cla06_1208_27",
+    "folder": "stock/021_Cla06_1208_27",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 505050
+    "zipBytes": 505050,
+    "category": "stock",
+    "zipFile": "Cla06_1208_27.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734830200649256961,
@@ -292,11 +358,14 @@
     "type": 2,
     "packageSize": 280.0,
     "dialVersion": "3",
-    "folder": "022_Cla06_1208_26",
+    "folder": "stock/022_Cla06_1208_26",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 391146
+    "zipBytes": 391146,
+    "category": "stock",
+    "zipFile": "Cla06_1208_26.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734830200737337345,
@@ -305,11 +374,14 @@
     "type": 2,
     "packageSize": 312.0,
     "dialVersion": "2",
-    "folder": "023_Cla06_1208_30",
+    "folder": "stock/023_Cla06_1208_30",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 501654
+    "zipBytes": 501654,
+    "category": "stock",
+    "zipFile": "Cla06_1208_30.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734918759313936385,
@@ -318,11 +390,14 @@
     "type": 2,
     "packageSize": 312.0,
     "dialVersion": "2",
-    "folder": "024_Cla06_1208_29",
+    "folder": "stock/024_Cla06_1208_29",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 507305
+    "zipBytes": 507305,
+    "category": "stock",
+    "zipFile": "Cla06_1208_29.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1730164332210728962,
@@ -331,11 +406,14 @@
     "type": 6,
     "packageSize": 416.0,
     "dialVersion": "1",
-    "folder": "025_Act061118_01",
+    "folder": "stock/025_Act061118_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 359354
+    "zipBytes": 359354,
+    "category": "stock",
+    "zipFile": "Act061118_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1726424753888604161,
@@ -344,11 +422,14 @@
     "type": 6,
     "packageSize": 224.0,
     "dialVersion": "1",
-    "folder": "026_Fun061101_02",
+    "folder": "stock/026_Fun061101_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 200701
+    "zipBytes": 200701,
+    "category": "stock",
+    "zipFile": "Fun061101_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735614044725940225,
@@ -357,11 +438,14 @@
     "type": 6,
     "packageSize": 113.0,
     "dialVersion": "1",
-    "folder": "027_Fun_061211_05_1",
+    "folder": "stock/027_Fun_061211_05_1",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 167101
+    "zipBytes": 167101,
+    "category": "stock",
+    "zipFile": "Fun_061211_05_1.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1726424753913769986,
@@ -370,11 +454,14 @@
     "type": 6,
     "packageSize": 224.0,
     "dialVersion": "1",
-    "folder": "028_Fun061101_01",
+    "folder": "stock/028_Fun061101_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 231311
+    "zipBytes": 231311,
+    "category": "stock",
+    "zipFile": "Fun061101_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734895753267089410,
@@ -383,11 +470,14 @@
     "type": 6,
     "packageSize": 65.0,
     "dialVersion": "6",
-    "folder": "029_Act06_1209_07_01",
+    "folder": "stock/029_Act06_1209_07_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 91042
+    "zipBytes": 91042,
+    "category": "stock",
+    "zipFile": "Act06_1209_07_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734895753237729282,
@@ -396,10 +486,13 @@
     "type": 6,
     "packageSize": null,
     "dialVersion": "7",
-    "folder": "030_Act06_1209_07_00",
+    "folder": "stock/030_Act06_1209_07_00",
     "hasZip": false,
     "hasPreview": true,
-    "error": "no packageUrl"
+    "error": "no packageUrl",
+    "category": "stock",
+    "zipFile": null,
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735547397466066946,
@@ -408,11 +501,14 @@
     "type": 1,
     "packageSize": 273.0,
     "dialVersion": "1",
-    "folder": "031_Cob06_1206_05",
+    "folder": "stock/031_Cob06_1206_05",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 610183
+    "zipBytes": 610183,
+    "category": "stock",
+    "zipFile": "Cob06_1206_05.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735547397528981506,
@@ -421,11 +517,14 @@
     "type": 1,
     "packageSize": 240.0,
     "dialVersion": "1",
-    "folder": "032_Cob06_1206_03",
+    "folder": "stock/032_Cob06_1206_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 555552
+    "zipBytes": 555552,
+    "category": "stock",
+    "zipFile": "Cob06_1206_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735547397558341634,
@@ -434,11 +533,14 @@
     "type": 1,
     "packageSize": 252.0,
     "dialVersion": "1",
-    "folder": "033_Cob06_1206_02",
+    "folder": "stock/033_Cob06_1206_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 584604
+    "zipBytes": 584604,
+    "category": "stock",
+    "zipFile": "Cob06_1206_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735547397591896065,
@@ -447,11 +549,14 @@
     "type": 1,
     "packageSize": 283.0,
     "dialVersion": "1",
-    "folder": "034_Cob06_1206_01",
+    "folder": "stock/034_Cob06_1206_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 618048
+    "zipBytes": 618048,
+    "category": "stock",
+    "zipFile": "Cob06_1206_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735547397499621378,
@@ -460,11 +565,14 @@
     "type": 1,
     "packageSize": 236.0,
     "dialVersion": "1",
-    "folder": "035_Cob06_1206_04",
+    "folder": "stock/035_Cob06_1206_04",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 534850
+    "zipBytes": 534850,
+    "category": "stock",
+    "zipFile": "Cob06_1206_04.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735546625835765761,
@@ -473,11 +581,14 @@
     "type": 1,
     "packageSize": 164.0,
     "dialVersion": "1",
-    "folder": "036_Col06_1206_05",
+    "folder": "stock/036_Col06_1206_05",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 350169
+    "zipBytes": 350169,
+    "category": "stock",
+    "zipFile": "Col06_1206_05.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735546625949011969,
@@ -486,11 +597,14 @@
     "type": 1,
     "packageSize": 155.0,
     "dialVersion": "1",
-    "folder": "037_Col06_1206_01",
+    "folder": "stock/037_Col06_1206_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 273942
+    "zipBytes": 273942,
+    "category": "stock",
+    "zipFile": "Col06_1206_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735546625919651842,
@@ -499,11 +613,14 @@
     "type": 1,
     "packageSize": 144.0,
     "dialVersion": "1",
-    "folder": "038_Col06_1206_02",
+    "folder": "stock/038_Col06_1206_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 219812
+    "zipBytes": 219812,
+    "category": "stock",
+    "zipFile": "Col06_1206_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735546625894486018,
@@ -512,11 +629,14 @@
     "type": 1,
     "packageSize": 158.0,
     "dialVersion": "1",
-    "folder": "039_Col06_1206_03",
+    "folder": "stock/039_Col06_1206_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 269058
+    "zipBytes": 269058,
+    "category": "stock",
+    "zipFile": "Col06_1206_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735546625865125889,
@@ -525,11 +645,14 @@
     "type": 1,
     "packageSize": 192.0,
     "dialVersion": "3",
-    "folder": "040_Col06_1206_04",
+    "folder": "stock/040_Col06_1206_04",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 353526
+    "zipBytes": 353526,
+    "category": "stock",
+    "zipFile": "Col06_1206_04.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1730483169984557057,
@@ -538,11 +661,14 @@
     "type": 1,
     "packageSize": 315.0,
     "dialVersion": "1",
-    "folder": "041_Lan06_1130_01",
+    "folder": "stock/041_Lan06_1130_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 1393846
+    "zipBytes": 1393846,
+    "category": "stock",
+    "zipFile": "Lan06_1130_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1730483170278158337,
@@ -551,11 +677,14 @@
     "type": 1,
     "packageSize": 390.0,
     "dialVersion": "1",
-    "folder": "042_Lan06_1130_03",
+    "folder": "stock/042_Lan06_1130_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 734890
+    "zipBytes": 734890,
+    "category": "stock",
+    "zipFile": "Lan06_1130_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1730483170307518465,
@@ -564,11 +693,14 @@
     "type": 1,
     "packageSize": 229.0,
     "dialVersion": "1",
-    "folder": "043_Lan06_1130_02",
+    "folder": "stock/043_Lan06_1130_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 479893
+    "zipBytes": 479893,
+    "category": "stock",
+    "zipFile": "Lan06_1130_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1730483170211049473,
@@ -577,11 +709,14 @@
     "type": 1,
     "packageSize": 283.0,
     "dialVersion": "1",
-    "folder": "044_Lan06_1130_05",
+    "folder": "stock/044_Lan06_1130_05",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 607953
+    "zipBytes": 607953,
+    "category": "stock",
+    "zipFile": "Lan06_1130_05.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1730483170244603906,
@@ -590,11 +725,14 @@
     "type": 2,
     "packageSize": 401.0,
     "dialVersion": "1",
-    "folder": "045_Lan06_1130_04",
+    "folder": "stock/045_Lan06_1130_04",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 731659
+    "zipBytes": 731659,
+    "category": "stock",
+    "zipFile": "Lan06_1130_04.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1730483170026500097,
@@ -603,11 +741,14 @@
     "type": 1,
     "packageSize": 283.0,
     "dialVersion": "1",
-    "folder": "046_Pla06_1130_05",
+    "folder": "stock/046_Pla06_1130_05",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 543346
+    "zipBytes": 543346,
+    "category": "stock",
+    "zipFile": "Pla06_1130_05.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1730483170064248834,
@@ -616,11 +757,14 @@
     "type": 1,
     "packageSize": 270.0,
     "dialVersion": "1",
-    "folder": "047_Pla06_1130_04",
+    "folder": "stock/047_Pla06_1130_04",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 505454
+    "zipBytes": 505454,
+    "category": "stock",
+    "zipFile": "Pla06_1130_04.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1730483170097803266,
@@ -629,11 +773,14 @@
     "type": 1,
     "packageSize": 259.0,
     "dialVersion": "1",
-    "folder": "048_Pla06_1130_03",
+    "folder": "stock/048_Pla06_1130_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 484868
+    "zipBytes": 484868,
+    "category": "stock",
+    "zipFile": "Pla06_1130_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1730483170173300738,
@@ -642,11 +789,14 @@
     "type": 1,
     "packageSize": 266.0,
     "dialVersion": "1",
-    "folder": "049_Pla06_1130_01",
+    "folder": "stock/049_Pla06_1130_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 477827
+    "zipBytes": 477827,
+    "category": "stock",
+    "zipFile": "Pla06_1130_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1730483170135552001,
@@ -655,11 +805,14 @@
     "type": 1,
     "packageSize": 335.0,
     "dialVersion": "1",
-    "folder": "050_Pla06_1130_02",
+    "folder": "stock/050_Pla06_1130_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 613241
+    "zipBytes": 613241,
+    "category": "stock",
+    "zipFile": "Pla06_1130_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1798555707314065410,
@@ -668,11 +821,14 @@
     "type": 1,
     "packageSize": 160.0,
     "dialVersion": "6",
-    "folder": "051_CW07_6205_01",
+    "folder": "stock/051_CW07_6205_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 131762
+    "zipBytes": 131762,
+    "category": "stock",
+    "zipFile": "CW07_6205_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1798555707385368578,
@@ -681,11 +837,14 @@
     "type": 1,
     "packageSize": 160.0,
     "dialVersion": "3",
-    "folder": "052_CW07_6205_02",
+    "folder": "stock/052_CW07_6205_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 131631
+    "zipBytes": 131631,
+    "category": "stock",
+    "zipFile": "CW07_6205_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1798555707511197698,
@@ -694,11 +853,14 @@
     "type": 1,
     "packageSize": 160.0,
     "dialVersion": "4",
-    "folder": "053_CW07_6205_04",
+    "folder": "stock/053_CW07_6205_04",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 131182
+    "zipBytes": 131182,
+    "category": "stock",
+    "zipFile": "CW07_6205_04.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1798555707561529345,
@@ -707,11 +869,14 @@
     "type": 1,
     "packageSize": 160.0,
     "dialVersion": "4",
-    "folder": "054_CW07_6205_05",
+    "folder": "stock/054_CW07_6205_05",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 131338
+    "zipBytes": 131338,
+    "category": "stock",
+    "zipFile": "CW07_6205_05.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1798555707607666690,
@@ -720,11 +885,14 @@
     "type": 1,
     "packageSize": 160.0,
     "dialVersion": "4",
-    "folder": "055_CW07_6205_06",
+    "folder": "stock/055_CW07_6205_06",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 131672
+    "zipBytes": 131672,
+    "category": "stock",
+    "zipFile": "CW07_6205_06.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1798555707649609730,
@@ -733,11 +901,14 @@
     "type": 1,
     "packageSize": 160.0,
     "dialVersion": "4",
-    "folder": "056_CW07_6205_07",
+    "folder": "stock/056_CW07_6205_07",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 131842
+    "zipBytes": 131842,
+    "category": "stock",
+    "zipFile": "CW07_6205_07.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1798555707691552770,
@@ -746,11 +917,14 @@
     "type": 1,
     "packageSize": 160.0,
     "dialVersion": "4",
-    "folder": "057_CW07_6205_08",
+    "folder": "stock/057_CW07_6205_08",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 128259
+    "zipBytes": 128259,
+    "category": "stock",
+    "zipFile": "CW07_6205_08.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1798555707435700226,
@@ -759,11 +933,14 @@
     "type": 1,
     "packageSize": 160.0,
     "dialVersion": "4",
-    "folder": "058_CW07_6205_03",
+    "folder": "stock/058_CW07_6205_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 131585
+    "zipBytes": 131585,
+    "category": "stock",
+    "zipFile": "CW07_6205_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1820655198899331073,
@@ -772,11 +949,14 @@
     "type": 1,
     "packageSize": 256.0,
     "dialVersion": "6",
-    "folder": "059_CW07_18404",
+    "folder": "stock/059_CW07_18404",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 544881
+    "zipBytes": 544881,
+    "category": "stock",
+    "zipFile": "CW07_18404.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1820655198983217153,
@@ -785,11 +965,14 @@
     "type": 1,
     "packageSize": 256.0,
     "dialVersion": "2",
-    "folder": "060_CW07_18405",
+    "folder": "stock/060_CW07_18405",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 495888
+    "zipBytes": 495888,
+    "category": "stock",
+    "zipFile": "CW07_18405.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1820655199062908930,
@@ -798,11 +981,14 @@
     "type": 1,
     "packageSize": 256.0,
     "dialVersion": "2",
-    "folder": "061_CW07_18401",
+    "folder": "stock/061_CW07_18401",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 533357
+    "zipBytes": 533357,
+    "category": "stock",
+    "zipFile": "CW07_18401.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1820655199142600705,
@@ -811,11 +997,14 @@
     "type": 1,
     "packageSize": 256.0,
     "dialVersion": "2",
-    "folder": "062_CW07_18402",
+    "folder": "stock/062_CW07_18402",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 432855
+    "zipBytes": 432855,
+    "category": "stock",
+    "zipFile": "CW07_18402.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1820655199222292482,
@@ -824,11 +1013,14 @@
     "type": 1,
     "packageSize": 256.0,
     "dialVersion": "5",
-    "folder": "063_CW07_18403",
+    "folder": "stock/063_CW07_18403",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 525271
+    "zipBytes": 525271,
+    "category": "stock",
+    "zipFile": "CW07_18403.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264972295516162,
@@ -837,11 +1029,14 @@
     "type": 1,
     "packageSize": 256.0,
     "dialVersion": "1",
-    "folder": "064_Pets061031_05",
+    "folder": "stock/064_Pets061031_05",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 412281
+    "zipBytes": 412281,
+    "category": "stock",
+    "zipFile": "Pets061031_05.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264972220018689,
@@ -850,11 +1045,14 @@
     "type": 1,
     "packageSize": 288.0,
     "dialVersion": "1",
-    "folder": "065_Pets061031_04",
+    "folder": "stock/065_Pets061031_04",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 481113
+    "zipBytes": 481113,
+    "category": "stock",
+    "zipFile": "Pets061031_04.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264972140326913,
@@ -863,11 +1061,14 @@
     "type": 1,
     "packageSize": 288.0,
     "dialVersion": "1",
-    "folder": "066_Pets061031_03",
+    "folder": "stock/066_Pets061031_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 465080
+    "zipBytes": 465080,
+    "category": "stock",
+    "zipFile": "Pets061031_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264972010303492,
@@ -876,11 +1077,14 @@
     "type": 1,
     "packageSize": 288.0,
     "dialVersion": "1",
-    "folder": "067_Pets061031_02",
+    "folder": "stock/067_Pets061031_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 476451
+    "zipBytes": 476451,
+    "category": "stock",
+    "zipFile": "Pets061031_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264971788005378,
@@ -889,11 +1093,14 @@
     "type": 1,
     "packageSize": 704.0,
     "dialVersion": "2",
-    "folder": "068_Pets061031_01",
+    "folder": "stock/068_Pets061031_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 490650
+    "zipBytes": 490650,
+    "category": "stock",
+    "zipFile": "Pets061031_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264972928856065,
@@ -902,11 +1109,14 @@
     "type": 1,
     "packageSize": 480.0,
     "dialVersion": "2",
-    "folder": "069_Mod061031_05",
+    "folder": "stock/069_Mod061031_05",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 412523
+    "zipBytes": 412523,
+    "category": "stock",
+    "zipFile": "Mod061031_05.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264972559757314,
@@ -915,11 +1125,14 @@
     "type": 1,
     "packageSize": 512.0,
     "dialVersion": "2",
-    "folder": "070_Mod061031_03",
+    "folder": "stock/070_Mod061031_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 423863
+    "zipBytes": 423863,
+    "category": "stock",
+    "zipFile": "Mod061031_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264972727529473,
@@ -928,11 +1141,14 @@
     "type": 1,
     "packageSize": 512.0,
     "dialVersion": "2",
-    "folder": "071_Mod061031_04",
+    "folder": "stock/071_Mod061031_04",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 431160
+    "zipBytes": 431160,
+    "category": "stock",
+    "zipFile": "Mod061031_04.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264972371013633,
@@ -941,11 +1157,14 @@
     "type": 1,
     "packageSize": 576.0,
     "dialVersion": "2",
-    "folder": "072_Mod061031_01",
+    "folder": "stock/072_Mod061031_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 505029
+    "zipBytes": 505029,
+    "category": "stock",
+    "zipFile": "Mod061031_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1720264972450705410,
@@ -954,11 +1173,14 @@
     "type": 1,
     "packageSize": 544.0,
     "dialVersion": "2",
-    "folder": "073_Mod061031_02",
+    "folder": "stock/073_Mod061031_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 478325
+    "zipBytes": 478325,
+    "category": "stock",
+    "zipFile": "Mod061031_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1730164332244283393,
@@ -967,11 +1189,14 @@
     "type": 1,
     "packageSize": 128.0,
     "dialVersion": "1",
-    "folder": "074_Act061129_08",
+    "folder": "stock/074_Act061129_08",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 101262
+    "zipBytes": 101262,
+    "category": "stock",
+    "zipFile": "Act061129_08.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735480073438466049,
@@ -980,11 +1205,14 @@
     "type": 6,
     "packageSize": 133.0,
     "dialVersion": "1",
-    "folder": "075_Act06_1130_02",
+    "folder": "stock/075_Act06_1130_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 146753
+    "zipBytes": 146753,
+    "category": "stock",
+    "zipFile": "Act06_1130_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735614044788854786,
@@ -993,11 +1221,14 @@
     "type": 6,
     "packageSize": 528.0,
     "dialVersion": "3",
-    "folder": "076_Fun_061211_05_3",
+    "folder": "stock/076_Fun_061211_05_3",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 2061298
+    "zipBytes": 2061298,
+    "category": "stock",
+    "zipFile": "Fun_061211_05_3.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735614044759494658,
@@ -1006,11 +1237,14 @@
     "type": 6,
     "packageSize": 144.0,
     "dialVersion": "3",
-    "folder": "077_Fun_061211_05_2",
+    "folder": "stock/077_Fun_061211_05_2",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 152354
+    "zipBytes": 152354,
+    "category": "stock",
+    "zipFile": "Fun_061211_05_2.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1731504852702900226,
@@ -1019,11 +1253,14 @@
     "type": 1,
     "packageSize": 160.0,
     "dialVersion": "2",
-    "folder": "078_Act06_1201_03",
+    "folder": "stock/078_Act06_1201_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 125959
+    "zipBytes": 125959,
+    "category": "stock",
+    "zipFile": "Act06_1201_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1726424753834078209,
@@ -1032,11 +1269,14 @@
     "type": 1,
     "packageSize": 768.0,
     "dialVersion": "2",
-    "folder": "079_Num061101_05",
+    "folder": "stock/079_Num061101_05",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 607024
+    "zipBytes": 607024,
+    "category": "stock",
+    "zipFile": "Num061101_05.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1726424754014433281,
@@ -1045,11 +1285,14 @@
     "type": 6,
     "packageSize": 512.0,
     "dialVersion": "2",
-    "folder": "080_num061109_09",
+    "folder": "stock/080_num061109_09",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 897314
+    "zipBytes": 897314,
+    "category": "stock",
+    "zipFile": "num061109_09.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1726424753938935810,
@@ -1058,11 +1301,14 @@
     "type": 1,
     "packageSize": 672.0,
     "dialVersion": "2",
-    "folder": "081_Num061101_02",
+    "folder": "stock/081_Num061101_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 575437
+    "zipBytes": 575437,
+    "category": "stock",
+    "zipFile": "Num061101_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1726424753783746562,
@@ -1071,11 +1317,14 @@
     "type": 1,
     "packageSize": 672.0,
     "dialVersion": "2",
-    "folder": "082_Num061101_03",
+    "folder": "stock/082_Num061101_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 530189
+    "zipBytes": 530189,
+    "category": "stock",
+    "zipFile": "Num061101_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1726424753964101634,
@@ -1084,11 +1333,14 @@
     "type": 6,
     "packageSize": 512.0,
     "dialVersion": "1",
-    "folder": "083_num061109_07",
+    "folder": "stock/083_num061109_07",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 759029
+    "zipBytes": 759029,
+    "category": "stock",
+    "zipFile": "num061109_07.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1726424753754386433,
@@ -1097,11 +1349,14 @@
     "type": 1,
     "packageSize": 608.0,
     "dialVersion": "2",
-    "folder": "084_Num061101_01",
+    "folder": "stock/084_Num061101_01",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 524343
+    "zipBytes": 524343,
+    "category": "stock",
+    "zipFile": "Num061101_01.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1726424753989267457,
@@ -1110,11 +1365,14 @@
     "type": 6,
     "packageSize": 512.0,
     "dialVersion": "1",
-    "folder": "085_num061109_08",
+    "folder": "stock/085_num061109_08",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 950219
+    "zipBytes": 950219,
+    "category": "stock",
+    "zipFile": "num061109_08.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1726424753808912385,
@@ -1123,11 +1381,14 @@
     "type": 1,
     "packageSize": 736.0,
     "dialVersion": "2",
-    "folder": "086_Num061101_04",
+    "folder": "stock/086_Num061101_04",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 611168
+    "zipBytes": 611168,
+    "category": "stock",
+    "zipFile": "Num061101_04.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1826261363080876034,
@@ -1136,10 +1397,13 @@
     "type": 6,
     "packageSize": null,
     "dialVersion": "8",
-    "folder": "087_CW07_6201_01",
+    "folder": "stock/087_CW07_6201_01",
     "hasZip": false,
     "hasPreview": true,
-    "error": "no packageUrl"
+    "error": "no packageUrl",
+    "category": "stock",
+    "zipFile": null,
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734830200527622145,
@@ -1148,11 +1412,14 @@
     "type": 1,
     "packageSize": 231.0,
     "dialVersion": "2",
-    "folder": "088_Cla06_1209_44",
+    "folder": "stock/088_Cla06_1209_44",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 293485
+    "zipBytes": 293485,
+    "category": "stock",
+    "zipFile": "Cla06_1209_44.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734830200678617089,
@@ -1161,11 +1428,14 @@
     "type": 1,
     "packageSize": 126.0,
     "dialVersion": "3",
-    "folder": "089_Cla06_1208_45",
+    "folder": "stock/089_Cla06_1208_45",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 144808
+    "zipBytes": 144808,
+    "category": "stock",
+    "zipFile": "Cla06_1208_45.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1818117780715397121,
@@ -1174,11 +1444,14 @@
     "type": 1,
     "packageSize": 320.0,
     "dialVersion": "1",
-    "folder": "090_CW06G_163_02",
+    "folder": "stock/090_CW06G_163_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 522044
+    "zipBytes": 522044,
+    "category": "stock",
+    "zipFile": "CW06G_163_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1826508310425423873,
@@ -1187,10 +1460,13 @@
     "type": 1,
     "packageSize": null,
     "dialVersion": "1",
-    "folder": "091_CWR05G_1208_00",
+    "folder": "stock/091_CWR05G_1208_00",
     "hasZip": false,
     "hasPreview": true,
-    "error": "no packageUrl"
+    "error": "no packageUrl",
+    "category": "stock",
+    "zipFile": null,
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1826264637842444289,
@@ -1199,11 +1475,14 @@
     "type": 1,
     "packageSize": 384.0,
     "dialVersion": "4",
-    "folder": "092_CW06G_166_03",
+    "folder": "stock/092_CW06G_166_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 621342
+    "zipBytes": 621342,
+    "category": "stock",
+    "zipFile": "CW06G_166_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1826451913692205057,
@@ -1212,11 +1491,14 @@
     "type": 2,
     "packageSize": 436.0,
     "dialVersion": "1",
-    "folder": "093_Act06_1219_04",
+    "folder": "stock/093_Act06_1219_04",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 363719
+    "zipBytes": 363719,
+    "category": "stock",
+    "zipFile": "Act06_1219_04.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735485396798771201,
@@ -1225,11 +1507,14 @@
     "type": 1,
     "packageSize": 260.0,
     "dialVersion": "2",
-    "folder": "094_Cla06_1127_05",
+    "folder": "stock/094_Cla06_1127_05",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 482304
+    "zipBytes": 482304,
+    "category": "stock",
+    "zipFile": "Cla06_1127_05.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735485396769411074,
@@ -1238,11 +1523,14 @@
     "type": 1,
     "packageSize": 258.0,
     "dialVersion": "2",
-    "folder": "095_Cla06_1127_06",
+    "folder": "stock/095_Cla06_1127_06",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 458855
+    "zipBytes": 458855,
+    "category": "stock",
+    "zipFile": "Cla06_1127_06.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735485396735856642,
@@ -1251,11 +1539,14 @@
     "type": 1,
     "packageSize": 276.0,
     "dialVersion": "2",
-    "folder": "096_Cla06_1127_07",
+    "folder": "stock/096_Cla06_1127_07",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 530882
+    "zipBytes": 530882,
+    "category": "stock",
+    "zipFile": "Cla06_1127_07.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735485396698107905,
@@ -1264,11 +1555,14 @@
     "type": 1,
     "packageSize": 270.0,
     "dialVersion": "2",
-    "folder": "097_Cla06_1127_08",
+    "folder": "stock/097_Cla06_1127_08",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 532413
+    "zipBytes": 532413,
+    "category": "stock",
+    "zipFile": "Cla06_1127_08.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1735485396668747777,
@@ -1277,11 +1571,14 @@
     "type": 1,
     "packageSize": 236.0,
     "dialVersion": "2",
-    "folder": "098_Cla06_1127_09",
+    "folder": "stock/098_Cla06_1127_09",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 500690
+    "zipBytes": 500690,
+    "category": "stock",
+    "zipFile": "Cla06_1127_09.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1731150769353699330,
@@ -1290,11 +1587,14 @@
     "type": 1,
     "packageSize": 176.0,
     "dialVersion": "1",
-    "folder": "099_Cla06_1127_14",
+    "folder": "stock/099_Cla06_1127_14",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 307077
+    "zipBytes": 307077,
+    "category": "stock",
+    "zipFile": "Cla06_1127_14.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1731150769416613889,
@@ -1303,11 +1603,14 @@
     "type": 1,
     "packageSize": 192.0,
     "dialVersion": "1",
-    "folder": "100_Cla06_1127_12",
+    "folder": "stock/100_Cla06_1127_12",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 320197
+    "zipBytes": 320197,
+    "category": "stock",
+    "zipFile": "Cla06_1127_12.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1731150769387253761,
@@ -1316,11 +1619,14 @@
     "type": 1,
     "packageSize": 194.0,
     "dialVersion": "1",
-    "folder": "101_Cla06_1127_13",
+    "folder": "stock/101_Cla06_1127_13",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 325917
+    "zipBytes": 325917,
+    "category": "stock",
+    "zipFile": "Cla06_1127_13.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1731150769479528450,
@@ -1329,11 +1635,14 @@
     "type": 1,
     "packageSize": 186.0,
     "dialVersion": "1",
-    "folder": "102_Cla06_1127_10",
+    "folder": "stock/102_Cla06_1127_10",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 295078
+    "zipBytes": 295078,
+    "category": "stock",
+    "zipFile": "Cla06_1127_10.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1731150769450168322,
@@ -1342,11 +1651,14 @@
     "type": 1,
     "packageSize": 186.0,
     "dialVersion": "1",
-    "folder": "103_Cla06_1127_11",
+    "folder": "stock/103_Cla06_1127_11",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 288585
+    "zipBytes": 288585,
+    "category": "stock",
+    "zipFile": "Cla06_1127_11.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734830200556982274,
@@ -1355,11 +1667,14 @@
     "type": 1,
     "packageSize": 230.0,
     "dialVersion": "2",
-    "folder": "104_Cla06_1209_42",
+    "folder": "stock/104_Cla06_1209_42",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 318068
+    "zipBytes": 318068,
+    "category": "stock",
+    "zipFile": "Cla06_1209_42.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734894498872397826,
@@ -1368,11 +1683,14 @@
     "type": 6,
     "packageSize": 352.0,
     "dialVersion": "1",
-    "folder": "105_Twisted061109_02",
+    "folder": "stock/105_Twisted061109_02",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 404505
+    "zipBytes": 404505,
+    "category": "stock",
+    "zipFile": "Twisted061109_02.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734894498910146561,
@@ -1381,11 +1699,14 @@
     "type": 6,
     "packageSize": 192.0,
     "dialVersion": "1",
-    "folder": "106_Twisted061109_03",
+    "folder": "stock/106_Twisted061109_03",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 444954
+    "zipBytes": 444954,
+    "category": "stock",
+    "zipFile": "Twisted061109_03.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1734830200707977217,
@@ -1394,11 +1715,14 @@
     "type": 2,
     "packageSize": 112.0,
     "dialVersion": "2",
-    "folder": "107_Cla06_1208_41",
+    "folder": "stock/107_Cla06_1208_41",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 81262
+    "zipBytes": 81262,
+    "category": "stock",
+    "zipFile": "Cla06_1208_41.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1826552307969740802,
@@ -1407,11 +1731,14 @@
     "type": 1,
     "packageSize": 128.0,
     "dialVersion": "1",
-    "folder": "108_CW07_3001_0301",
+    "folder": "stock/108_CW07_3001_0301",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 104038
+    "zipBytes": 104038,
+    "category": "stock",
+    "zipFile": "CW07_3001_0301.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1826552308024266753,
@@ -1420,11 +1747,14 @@
     "type": 1,
     "packageSize": 128.0,
     "dialVersion": "1",
-    "folder": "109_CW07_3001_0201",
+    "folder": "stock/109_CW07_3001_0201",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 117317
+    "zipBytes": 117317,
+    "category": "stock",
+    "zipFile": "CW07_3001_0201.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1826552308074598401,
@@ -1433,11 +1763,14 @@
     "type": 1,
     "packageSize": 128.0,
     "dialVersion": "1",
-    "folder": "110_CW07_3001_0401",
+    "folder": "stock/110_CW07_3001_0401",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 116962
+    "zipBytes": 116962,
+    "category": "stock",
+    "zipFile": "CW07_3001_0401.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1826552308124930050,
@@ -1446,11 +1779,14 @@
     "type": 1,
     "packageSize": 128.0,
     "dialVersion": "1",
-    "folder": "111_CW07_3001_0101",
+    "folder": "stock/111_CW07_3001_0101",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 100427
+    "zipBytes": 100427,
+    "category": "stock",
+    "zipFile": "CW07_3001_0101.zip",
+    "author": "Zeblaze / Creek"
   },
   {
     "id": 1826552308175261698,
@@ -1459,10 +1795,13 @@
     "type": 1,
     "packageSize": 128.0,
     "dialVersion": "1",
-    "folder": "112_CW07_3001_0501",
+    "folder": "stock/112_CW07_3001_0501",
     "hasZip": true,
     "hasPreview": true,
     "error": null,
-    "zipBytes": 107698
+    "zipBytes": 107698,
+    "category": "stock",
+    "zipFile": "CW07_3001_0501.zip",
+    "author": "Zeblaze / Creek"
   }
 ]
