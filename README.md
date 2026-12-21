@@ -1,13 +1,13 @@
 # Zeblaze Btalk 3 GPS Watch Faces
 
-Archive of **122** watch face entries (**10 custom** + **112 stock**) for the **Zeblaze Btalk 3 GPS** (`466×466`, Actions `ATS3085S` / Creek OS, firmware ID `4058`).
+Archive of **127** watch face entries (**15 custom** + **112 stock**) for the **Zeblaze Btalk 3 GPS** (`466×466`, Actions `ATS3085S` / Creek OS, firmware ID `4058`).
 
 - **Catalog index:** [`catalog.json`](catalog.json)
 - **Folders:**
   - `custom/` — Original watch faces created for Krono
   - `stock/` — Official Zeblaze / Creek stock watch faces
 
-## Custom Watch Faces (10)
+## Custom Watch Faces (15)
 
 | # | Preview | Name | File | Type | Size | Package |
 | ---: | :---: | :--- | :--- | :--- | ---: | :--- |
@@ -21,6 +21,11 @@ Archive of **122** watch face entries (**10 custom** + **112 stock**) for the **
 | 8 | <img src="custom/Krono_Abyss300_01/preview.png" width="64" alt="Krono Abyss 300" /> | **Krono Abyss 300** | `Krono_Abyss300_01` | Analog | 112 KB | [folder](custom/Krono_Abyss300_01/) |
 | 9 | <img src="custom/Krono_Terminal_01/preview.png" width="64" alt="Krono Terminal" /> | **Krono Terminal** | `Krono_Terminal_01` | Classic | 116 KB | [folder](custom/Krono_Terminal_01/) |
 | 10 | <img src="custom/Krono_Eclipse_01/preview.png" width="64" alt="Krono Eclipse" /> | **Krono Eclipse** | `Krono_Eclipse_01` | Analog | 150 KB | [folder](custom/Krono_Eclipse_01/) |
+| 11 | <img src="custom/Krono_PopFull_01/preview.png" width="64" alt="Krono Pop Full" /> | **Krono Pop Full** | `Krono_PopFull_01` | Fun | 330 KB | [folder](custom/Krono_PopFull_01/) |
+| 12 | <img src="custom/Krono_VogueSlim_01/preview.png" width="64" alt="Krono Vogue Slim" /> | **Krono Vogue Slim** | `Krono_VogueSlim_01` | Fun | 478 KB | [folder](custom/Krono_VogueSlim_01/) |
+| 13 | <img src="custom/Krono_ChromeDuo_01/preview.png" width="64" alt="Krono Chrome Duo" /> | **Krono Chrome Duo** | `Krono_ChromeDuo_01` | Fun | 380 KB | [folder](custom/Krono_ChromeDuo_01/) |
+| 14 | <img src="custom/Krono_WireSlim_01/preview.png" width="64" alt="Krono Wire Slim" /> | **Krono Wire Slim** | `Krono_WireSlim_01` | Fun | 734 KB | [folder](custom/Krono_WireSlim_01/) |
+| 15 | <img src="custom/Krono_BrutalBlock_01/preview.png" width="64" alt="Krono Brutal Block" /> | **Krono Brutal Block** | `Krono_BrutalBlock_01` | Fun | 343 KB | [folder](custom/Krono_BrutalBlock_01/) |
 
 ## Stock Watch Faces (112)
 
