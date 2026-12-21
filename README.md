@@ -1,17 +1,26 @@
 # Zeblaze Btalk 3 GPS Watch Faces
 
-Archive of **113** watch face entries (**1 custom** + **112 stock**) for the **Zeblaze Btalk 3 GPS** (`466×466`, Actions `ATS3085S` / Creek OS, firmware ID `4058`).
+Archive of **122** watch face entries (**10 custom** + **112 stock**) for the **Zeblaze Btalk 3 GPS** (`466×466`, Actions `ATS3085S` / Creek OS, firmware ID `4058`).
 
 - **Catalog index:** [`catalog.json`](catalog.json)
 - **Folders:**
   - `custom/` — Original watch faces created for Krono
   - `stock/` — Official Zeblaze / Creek stock watch faces
 
-## Custom Watch Faces (1)
+## Custom Watch Faces (10)
 
 | # | Preview | Name | File | Type | Size | Package |
 | ---: | :---: | :--- | :--- | :--- | ---: | :--- |
 | 1 | <img src="custom/Krono_Orbital_01/preview.png" width="64" alt="Krono Orbital" /> | **Krono Orbital** | `Krono_Orbital_01` | Analog | 197 KB | [folder](custom/Krono_Orbital_01/) |
+| 2 | <img src="custom/Krono_Bauhaus_01/preview.png" width="64" alt="Krono Bauhaus" /> | **Krono Bauhaus** | `Krono_Bauhaus_01` | Analog | 142 KB | [folder](custom/Krono_Bauhaus_01/) |
+| 3 | <img src="custom/Krono_CyberHUD_01/preview.png" width="64" alt="Krono Cyber HUD" /> | **Krono Cyber HUD** | `Krono_CyberHUD_01` | Classic | 150 KB | [folder](custom/Krono_CyberHUD_01/) |
+| 4 | <img src="custom/Krono_Solaris_01/preview.png" width="64" alt="Krono Solaris" /> | **Krono Solaris** | `Krono_Solaris_01` | Analog | 166 KB | [folder](custom/Krono_Solaris_01/) |
+| 5 | <img src="custom/Krono_FieldTac_01/preview.png" width="64" alt="Krono Field Tactical" /> | **Krono Field Tactical** | `Krono_FieldTac_01` | Analog | 111 KB | [folder](custom/Krono_FieldTac_01/) |
+| 6 | <img src="custom/Krono_NeonPulse_01/preview.png" width="64" alt="Krono Neon Pulse" /> | **Krono Neon Pulse** | `Krono_NeonPulse_01` | Classic | 140 KB | [folder](custom/Krono_NeonPulse_01/) |
+| 7 | <img src="custom/Krono_Monolith_01/preview.png" width="64" alt="Krono Monolith" /> | **Krono Monolith** | `Krono_Monolith_01` | Classic | 122 KB | [folder](custom/Krono_Monolith_01/) |
+| 8 | <img src="custom/Krono_Abyss300_01/preview.png" width="64" alt="Krono Abyss 300" /> | **Krono Abyss 300** | `Krono_Abyss300_01` | Analog | 101 KB | [folder](custom/Krono_Abyss300_01/) |
+| 9 | <img src="custom/Krono_Terminal_01/preview.png" width="64" alt="Krono Terminal" /> | **Krono Terminal** | `Krono_Terminal_01` | Classic | 95 KB | [folder](custom/Krono_Terminal_01/) |
+| 10 | <img src="custom/Krono_Eclipse_01/preview.png" width="64" alt="Krono Eclipse" /> | **Krono Eclipse** | `Krono_Eclipse_01` | Analog | 142 KB | [folder](custom/Krono_Eclipse_01/) |
 
 ## Stock Watch Faces (112)
 

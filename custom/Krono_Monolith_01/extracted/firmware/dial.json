@@ -1,0 +1,115 @@
+{
+  "frame_version": 1,
+  "dial_version": 1,
+  "name": "Krono_Monolith_01",
+  "preview": "preview_0565.bmp",
+  "dial_type": 1,
+  "resolution_ratio": "466x466",
+  "platform": "ats3085s",
+  "size": 140,
+  "describe_name": "Krono Monolith",
+  "enable_pic_compress": 0,
+  "item": [
+    {
+      "widget": "icon",
+      "type": "background",
+      "x": 0,
+      "y": 0,
+      "w": 466,
+      "h": 466,
+      "picture": "BG_0565.bmp"
+    },
+    {
+      "widget": "arc",
+      "type": "battery",
+      "x": 10,
+      "y": 10,
+      "w": 446,
+      "h": 446,
+      "start_angle": 0,
+      "end_angle": 360,
+      "fgcolor": "#F8FAFC",
+      "bgcolor": "#1C1E24",
+      "radius": 4,
+      "arc_width": 4,
+      "mode": 0
+    },
+    {
+      "widget": "text",
+      "type": "hour",
+      "x": 141,
+      "y": 88,
+      "w": 184,
+      "h": 120,
+      "fontnum": 10,
+      "font": "Hr",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "min",
+      "x": 141,
+      "y": 258,
+      "w": 184,
+      "h": 120,
+      "fontnum": 10,
+      "font": "Mn",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "array",
+      "type": "week",
+      "x": 58,
+      "y": 223,
+      "w": 54,
+      "h": 20,
+      "count": 7,
+      "array_img": "Week"
+    },
+    {
+      "widget": "text",
+      "type": "day",
+      "x": 364,
+      "y": 222,
+      "w": 36,
+      "h": 22,
+      "fontnum": 10,
+      "font": "Sm",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    }
+  ],
+  "fade_item": [
+    {
+      "widget": "text",
+      "type": "hour",
+      "x": 141,
+      "y": 88,
+      "w": 184,
+      "h": 120,
+      "fontnum": 10,
+      "font": "Hr",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "min",
+      "x": 141,
+      "y": 258,
+      "w": 184,
+      "h": 120,
+      "fontnum": 10,
+      "font": "Mn",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    }
+  ]
+}

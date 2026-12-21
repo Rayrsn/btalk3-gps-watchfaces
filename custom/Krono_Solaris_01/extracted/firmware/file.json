@@ -1,0 +1,13 @@
+{
+  "item": [
+    {
+      "name": "Num",
+      "format": "png"
+    },
+    {
+      "name": "Week",
+      "format": "png"
+    }
+  ],
+  "fade_item": []
+}
