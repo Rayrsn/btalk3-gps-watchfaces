@@ -516,7 +516,7 @@
     "name": "Krono Classic Mouse",
     "fileName": "Krono_Mickey_01",
     "type": 2,
-    "packageSize": 116,
+    "packageSize": 111,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_Mickey_01",
@@ -524,7 +524,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 119664,
+    "zipBytes": 113705,
     "error": null
   },
   {
@@ -532,7 +532,7 @@
     "name": "Krono Polka Mouse",
     "fileName": "Krono_Minnie_01",
     "type": 2,
-    "packageSize": 135,
+    "packageSize": 134,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_Minnie_01",
@@ -540,7 +540,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 138565,
+    "zipBytes": 137640,
     "error": null
   },
   {
