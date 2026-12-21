@@ -4,12 +4,12 @@
     "name": "Krono Orbital",
     "fileName": "Krono_Orbital_01",
     "type": 2,
-    "packageSize": 197,
+    "packageSize": 231,
     "dialVersion": "1",
     "folder": "custom/Krono_Orbital_01",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 228338,
+    "zipBytes": 237106,
     "error": null,
     "category": "custom",
     "zipFile": "Krono_Orbital_01.zip",
@@ -20,7 +20,7 @@
     "name": "Krono Bauhaus",
     "fileName": "Krono_Bauhaus_01",
     "type": 2,
-    "packageSize": 142,
+    "packageSize": 150,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_Bauhaus_01",
@@ -28,7 +28,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 145938,
+    "zipBytes": 154558,
     "error": null
   },
   {
@@ -36,7 +36,7 @@
     "name": "Krono Cyber HUD",
     "fileName": "Krono_CyberHUD_01",
     "type": 1,
-    "packageSize": 150,
+    "packageSize": 178,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_CyberHUD_01",
@@ -44,7 +44,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 153796,
+    "zipBytes": 182608,
     "error": null
   },
   {
@@ -52,7 +52,7 @@
     "name": "Krono Solaris",
     "fileName": "Krono_Solaris_01",
     "type": 2,
-    "packageSize": 166,
+    "packageSize": 178,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_Solaris_01",
@@ -60,7 +60,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 170712,
+    "zipBytes": 182362,
     "error": null
   },
   {
@@ -68,7 +68,7 @@
     "name": "Krono Field Tactical",
     "fileName": "Krono_FieldTac_01",
     "type": 2,
-    "packageSize": 111,
+    "packageSize": 124,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_FieldTac_01",
@@ -76,7 +76,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 114429,
+    "zipBytes": 127827,
     "error": null
   },
   {
@@ -84,7 +84,7 @@
     "name": "Krono Neon Pulse",
     "fileName": "Krono_NeonPulse_01",
     "type": 1,
-    "packageSize": 140,
+    "packageSize": 162,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_NeonPulse_01",
@@ -92,7 +92,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 143847,
+    "zipBytes": 166546,
     "error": null
   },
   {
@@ -100,7 +100,7 @@
     "name": "Krono Monolith",
     "fileName": "Krono_Monolith_01",
     "type": 1,
-    "packageSize": 122,
+    "packageSize": 128,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_Monolith_01",
@@ -108,7 +108,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 125160,
+    "zipBytes": 132002,
     "error": null
   },
   {
@@ -116,7 +116,7 @@
     "name": "Krono Abyss 300",
     "fileName": "Krono_Abyss300_01",
     "type": 2,
-    "packageSize": 101,
+    "packageSize": 112,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_Abyss300_01",
@@ -124,7 +124,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 104104,
+    "zipBytes": 115211,
     "error": null
   },
   {
@@ -148,7 +148,7 @@
     "name": "Krono Eclipse",
     "fileName": "Krono_Eclipse_01",
     "type": 2,
-    "packageSize": 142,
+    "packageSize": 150,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_Eclipse_01",
@@ -156,7 +156,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 146251,
+    "zipBytes": 154404,
     "error": null
   },
   {
