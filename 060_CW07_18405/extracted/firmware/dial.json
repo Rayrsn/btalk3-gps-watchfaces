@@ -1,0 +1,141 @@
+{
+	"frame_version": 1,
+	"dial_version": 2,
+	"name": "CW07_18405",
+	"preview": "preview_0565.bmp",
+	"dial_type": 1,
+	"resolution_ratio": "466x466",
+	"platform": "ats3085s",
+	"size": 256,
+	"describe_name":"running",
+	"enable_pic_compress": 0,
+	"app_preview": "app_preview.png",
+	"item": [
+		{
+			"widget": "icon",
+			"type": "background",
+			"x": 0,
+			"y": 0,
+			"w": 466,
+			"h": 466,
+			"picture": "Bg_0565.bmp"
+		},
+
+		{
+			"widget": "text",
+			"type": "battery",
+			"x": 117,
+			"y": 52,
+			"w": 50,
+			"h": 24,
+			"fontnum": 11,
+			"font": "Data",
+			"enable_font": 0,
+			"unit_count":10,
+			"align":"right"
+			
+		},
+		{
+			"widget": "array",
+			"type": "batarray",
+			"x": 167,
+			"y": 48,
+			"w": 32,
+			"h": 32,
+			"count": 11,
+			"array_img": "Battary"
+		},
+		
+		{
+			"widget": "text",
+			"type": "hour",
+			"x": 44,
+			"y": 80,
+			"w": 228,
+			"h": 120,
+			"fontnum": 10,
+			"font": "Time",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		},
+		{
+			"widget": "icon",
+			"type": "other",
+			"x": 158,
+			"y": 80,
+			"w": 114,
+			"h": 120,
+			"picture": "other_8888.png"
+		},
+        {
+			"widget": "text",
+			"type": "min",
+			"x": 44,
+			"y": 204,
+			"w": 228,
+			"h": 120,
+			"fontnum": 10,
+			"font": "Time",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		},
+		
+			{
+				"widget": "text",
+				"type": "calorie",
+				"x": 90,
+				"y": 366,
+				"w": 48,
+				"h": 24,
+				"fontnum": 11,
+				"font": "Data",
+				"enable_font": 0,
+				"align":"center"
+			},
+		
+			{
+				"widget": "text",
+				"type": "step",
+				"x": 171,
+				"y": 366,
+				"w": 60,
+				"h": 24,
+				"fontnum": 11,
+				"font": "Data",
+				"enable_font": 0,
+				"align":"center"
+			}
+
+		
+	],
+	"fade_item": [
+		{
+			"widget": "text",
+			"type": "hour",
+			"x": 44,
+			"y": 80,
+			"w": 228,
+			"h": 120,
+			"fontnum": 10,
+			"font": "Fade_Time",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		},
+        {
+			"widget": "text",
+			"type": "min",
+		    "x": 44,
+			"y": 204,
+			"w": 228,
+			"h": 120,
+			"fontnum": 10,
+			"font": "Fade_Time",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		}
+	]
+}

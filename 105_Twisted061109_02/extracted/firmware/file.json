@@ -1,0 +1,39 @@
+{
+    "item": [
+      {
+        "name": "hourhi",
+        "format": "png"
+      },
+	    {
+        "name": "hourlo",
+        "format": "png"
+      },
+	    {
+        "name": "minhi",
+        "format": "png"
+      },
+      {
+        "name": "minlo",
+        "format": "png"
+      }
+    ],
+	"fade_item": [
+    {
+      "name": "Fade/hourhi",
+      "format": "png"
+    },
+    {
+      "name": "Fade/hourlo",
+      "format": "png"
+    },
+    {
+      "name": "Fade/minhi",
+      "format": "png"
+    },
+    {
+      "name": "Fade/minlo",
+      "format": "png"
+    }
+	]
+ }
+  

@@ -1,0 +1,66 @@
+{
+    "color": {
+        "on_color_list": [
+            1,
+            1,
+			1,
+			1
+        ],
+        "widget_list": [
+            "text",
+            "text",
+            "text",
+            "text"          
+        ],
+        "serial_number_list": [
+            7,
+            8,
+            9,
+            10
+        ],
+        "pure_color": [
+            "#F5EEE5",
+            "#FFDFB1",
+            "#FBDAD3",
+            "#FF5253",
+            "#FFA34C",
+            "#ECFF3F",
+            "#5FF5AF",
+            "#5EEBEB",
+            "#5C9DFF",
+            "#BE6CF5"           
+        ]
+    },
+    "fade_color":{
+        "on_color_list": [
+            1,
+            1,
+			1,
+			1
+        ],
+        "widget_list": [
+            "text",
+            "text",
+            "text",
+            "text"          
+        ],
+        "serial_number_list": [
+            7,
+            8,
+            9,
+            10
+        ],
+        "pure_color": [
+            "#F5EEE5",
+            "#FFDFB1",
+            "#FBDAD3",
+            "#FF5253",
+            "#FFA34C",
+            "#ECFF3F",
+            "#5FF5AF",
+            "#5EEBEB",
+            "#5C9DFF",
+            "#BE6CF5"            
+        ]
+    }
+}

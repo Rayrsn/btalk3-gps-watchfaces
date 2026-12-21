@@ -1,0 +1,43 @@
+{
+ "color": {
+        "on_color_list": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "widget_list": [
+            "text",
+            "text",
+            "array",
+            "text",
+            "array",
+            "icon",
+            "icon",
+            "icon",
+            "text"
+        ],
+        "serial_number_list": [
+            4,
+            5,
+            11,
+            3,
+            2,
+            35,
+            42,
+            21,
+            20
+        ],
+        "pure_color": [
+            "#74FF41",
+            "#FFD8D1",
+            "#828CA0",
+            "#DBB772"
+        ]
+    }
+}

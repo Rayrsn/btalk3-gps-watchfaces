@@ -1,0 +1,15 @@
+{
+  "item": [
+	  {
+      "name": "Week",
+      "format": "png"
+    },
+    {
+      "name": "Batteries",
+      "format": "png"
+    }
+    ],
+	"fade_item": [
+	]
+ }
+  

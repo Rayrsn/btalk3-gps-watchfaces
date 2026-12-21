@@ -1,0 +1,34 @@
+{
+  "item": [
+    {
+      "name": "Day",
+      "format": "png"
+    },
+    {
+      "name": "Hour",
+      "format": "png"
+    },
+    {
+      "name": "Min",
+      "format": "png"
+    },
+    {
+      "name": "Month",
+      "format": "png"
+    },
+    {
+      "name": "Step",
+      "format": "png"
+    },
+    {
+      "name": "Week",
+      "format": "png"
+    }
+  ],
+"fade_item": [
+  {
+    "name": "Fade/Time",
+    "format": "png"
+  }
+]
+}

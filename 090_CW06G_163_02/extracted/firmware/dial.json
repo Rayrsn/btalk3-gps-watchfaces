@@ -1,0 +1,117 @@
+{
+  "frame_version": 1,
+  "dial_version": 1,
+  "name": "CW06G_163_02",
+  "preview": "preview_0565.bmp",
+  "dial_type": 1,
+  "resolution_ratio": "466x466", 
+  "platform": "ats3085c",
+  "size": 320,
+  "enable_pic_compress": 0,
+  "app_preview": "app_preview.png", 
+  "item": [
+    {
+      "widget": "icon",
+      "type": "background",
+      "x": 0,
+      "y": 0,
+      "w": 466,
+      "h": 466,
+      "picture": "Bg_0565.bmp"
+    },
+    
+    {
+			"widget": "text",
+			"type": "time",
+			"x": 57,
+			"y": 206,
+			"w": 352,
+			"h": 88,
+			"fontnum": 11,
+			"unit_count": 10,
+			"font": "Time",
+			"enable_font": 0,
+			"min_numwidth": 5,
+			"align": "center"
+		},
+    {
+      "widget": "text",
+      "type": "distance",
+      "x": 122,
+      "y": 386,
+      "w": 132,
+      "h": 24,
+      "font": "Data",
+      "fontnum": 11,
+      "unit_count": 10,
+      "align": "left"
+    },
+    {
+      "widget": "text",
+      "type": "calorie",
+      "x": 122,
+      "y": 346,
+      "w": 120,
+      "h": 24,
+      "font": "Data",
+      "fontnum": 11,
+      "align": "left"
+    },
+    {
+      "widget": "text",
+      "type": "step",
+      "x": 122,
+      "y": 306,
+      "w": 150,
+      "h": 24,
+      "font": "Data",
+      "fontnum": 11,
+      "align": "left"
+    },
+    {
+      "widget": "arc",
+      "type": "battery",
+      "x": 293,
+      "y": 307,
+      "w": 100,
+      "h": 100,
+      "start_angle": 0,
+      "end_angle": 360,
+      "fgcolor":"#D4FF47",
+      "radius": 10,
+      "arc_width":8,
+      "start_value": 0,
+      "end_value": 360,
+      "mode": 0
+  },
+    {
+      "widget": "text",
+      "type": "battery",
+      "x": 305,
+      "y": 359,
+      "w": 76,
+      "h": 16,
+      "font": "batarray",
+      "fontnum": 11,
+      "unit_count": 10,
+      "align": "center"
+    }
+  ],
+  "fade_item": [
+   
+    {
+			"widget": "text",
+			"type": "time",
+			"x": 57,
+			"y": 199,
+			"w": 352,
+			"h": 68,
+			"fontnum": 11,
+			"unit_count": 10,
+			"font": "Fade_Time",
+			"enable_font": 0,
+			"min_numwidth": 5,
+			"align": "center"
+		}
+  ]
+}

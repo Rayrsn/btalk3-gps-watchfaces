@@ -1,0 +1,185 @@
+{
+  "frame_version": 1,
+  "dial_version": 4,
+  "name": "CW07_6205_04",
+  "preview": "preview_0565.bmp",
+  "dial_type": 1,
+  "resolution_ratio": "466x466",
+  "platform": "ats3085s",
+  "size": 160,
+  "enable_pic_compress": 0,
+  "app_preview": "app_preview.png",
+  "item":[
+
+  {
+    "widget": "text",
+    "type": "min",
+    "x": 134,
+    "y": 212,
+    "w": 192,
+    "h": 132,
+    "fontnum": 10,
+    "font": "mins",
+    "color":"#988561",
+    "min_numwidth": 2
+},
+  {
+    "widget": "icon",
+    "type": "other",
+    "x": 134,
+    "y": 226,
+    "w": 192,
+    "h": 60,
+    "picture": "Rectangle_8888.png"
+  },
+{
+  "widget": "text",
+  "type": "hour",
+  "x": 117,
+  "y": 102,
+  "w": 232,
+  "h": 140,
+  "fontnum": 10,
+  "font": "hours",
+  "color":"#FFC046",
+  "min_numwidth": 2
+},
+ {
+    "widget": "array",
+    "type": "apm",
+    "x": 213,
+    "y": 344,
+    "w": 40,
+    "h": 20,
+    "count": 3,
+    "color":"#988561",
+    "array_img": "apm"
+  },
+  {
+    "widget": "icon",
+    "type": "battery",
+    "x": 223,
+    "y": 40,
+    "w": 20,
+    "h": 20,
+    "color":"#99732A",
+    "picture": "battery_8888.png" 
+  },
+  {
+    "widget": "arc",
+    "type": "battery",
+    "x": 215,
+    "y": 32,
+    "w": 36,
+    "h": 36,
+    "start_angle": 0,
+    "end_angle": 360,
+    "bgcolor": "#191307",
+    "fgcolor": "#FFC046",
+    "radius": 2,
+    "arc_width": 3
+  },
+  {
+    "widget": "icon",
+    "type": "step",
+    "x": 46,
+    "y": 201,
+    "w": 28,
+    "h": 28,
+    "color":"#988561",
+    "picture": "steps_8888.png"
+  },
+  {
+    "widget": "text",
+      "type": "step",
+      "x": 27,
+      "y": 236,
+      "w": 66,
+      "h": 20,
+      "fontnum": 11,
+      "unit_count":10,
+      "color":"#988561",
+      "align": "center",
+      "font": "Data"
+  },
+  {
+    "widget": "icon",
+    "type": "calorie",
+    "x": 393,
+    "y": 201,
+    "w": 28,
+    "h": 28,
+    "color":"#988561",
+    "picture": "kcal_8888.png"
+  },
+  {
+    "widget": "text",
+      "type": "calorie",
+      "x": 381,
+      "y": 236,
+      "w": 48,
+      "h": 20,
+      "fontnum": 11,
+      "color":"#988561",
+      "align": "center",
+      "font": "Data"
+  },
+  {
+    "widget": "text",
+      "type": "day",
+      "x": 251,
+      "y": 401,
+      "w": 40,
+      "h": 32,
+      "fontnum": 10,
+      "color":"#988561",
+      "font": "Day",
+      "min_numwidth": 2
+  },
+  {
+    "widget": "array",
+    "type": "month",
+    "x": 175,
+    "y": 401,
+    "w": 72,
+    "h": 32,
+    "count": 12,
+    "color":"#988561",
+    "array_img": "Month"
+  }
+],
+"fade_item": [
+  {
+    "widget": "text",
+    "type": "min",
+    "x": 134,
+    "y": 212,
+    "w": 192,
+    "h": 132,
+    "fontnum": 10,
+    "font": "mins",
+    "min_numwidth": 2
+},
+  {
+    "widget": "icon",
+    "type": "other",
+    "x": 134,
+    "y": 226,
+    "w": 192,
+    "h": 60,
+    "picture": "Rectangle_8888.png"
+  },
+{
+  "widget": "text",
+  "type": "hour",
+  "x": 117,
+  "y": 102,
+  "w": 232,
+  "h": 140,
+  "fontnum": 10,
+  "font": "hours",
+  "min_numwidth": 2
+}
+]
+}
+  

@@ -1,0 +1,118 @@
+{
+  "frame_version": 1,
+  "dial_version": 1,
+  "name": "CW06G_18701",
+  "preview": "preview_0565.bmp",
+  "dial_type": 1,
+  "resolution_ratio": "466x466",
+  "platform": "ats3085c",
+  "size": 512,
+  "enable_pic_compress": 0,
+  "describe_name":"Camera",
+  "app_preview": "app_preview.png",
+  "item":[
+    {
+    "widget": "icon",
+    "type": "background",
+    "x": 0,
+    "y": 0,
+    "w": 466,
+    "h": 466 ,
+    "picture": "BG_0565.bmp"
+  },
+    {
+    "widget": "array",
+    "type": "week",
+    "x": 46,
+    "y": 344,
+    "w": 374,
+    "h": 122,
+    "count": 7,
+    "array_img": "Week" 
+  },
+  {
+    "widget": "pointer",
+    "type": "hour", 
+    "x": 223,
+    "y": 121,
+    "w": 466,
+    "h": 466,
+    "picture": "hour_8888.png",
+    "rotation": 304,
+    "centerx": 10,
+    "centery": 112,
+    "start_angle": 0,
+    "end_angle": 360,
+    "start_value": 0,
+    "end_value": 360
+  },
+  {
+    "widget": "pointer",
+    "type": "min", 
+    "x": 226,
+    "y": 59,
+    "w": 466,
+    "h": 466,
+    "picture": "minute_8888.png",
+    "rotation": 51,
+    "centerx": 7,
+    "centery": 174,
+    "start_angle": 0,
+    "end_angle": 360,
+    "start_value": 0,
+    "end_value": 360
+  },
+  {
+    "widget": "pointer",
+    "type": "second", 
+    "x": 225,
+    "y": 61,
+    "w": 466,
+    "h": 466,
+    "picture": "second_8888.png",
+    "rotation": 180,
+    "centerx": 8,
+    "centery": 172,
+    "start_angle": 0,
+    "end_angle": 360,
+    "start_value": 0,
+    "end_value": 360
+  }
+  
+],
+"fade_item": [
+   {
+    "widget": "pointer",
+    "type": "hour", 
+    "x": 223,
+    "y": 121,
+    "w": 466,
+    "h": 466,
+    "picture": "hour_8888.png",
+    "rotation": 304,
+    "centerx": 10,
+    "centery": 112,
+    "start_angle": 0,
+    "end_angle": 360,
+    "start_value": 0,
+    "end_value": 360
+  },
+  {
+    "widget": "pointer",
+    "type": "min", 
+    "x": 226,
+    "y": 59,
+    "w": 466,
+    "h": 466,
+    "picture": "minute_8888.png",
+    "rotation": 51,
+    "centerx": 7,
+    "centery": 174,
+    "start_angle": 0,
+    "end_angle": 360,
+    "start_value": 0,
+    "end_value": 360
+  }
+]
+}
+  

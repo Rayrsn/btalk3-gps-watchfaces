@@ -1,0 +1,28 @@
+{
+  "item": [
+    {
+      "name": "Data",
+      "format": "png"
+    },
+    {
+      "name": "batarray",
+      "format": "bmp"
+    },
+    {
+      "name": "Time",
+      "format": "png"
+    }
+   
+    ,
+    {
+      "name": "Edata",
+      "format": "png"
+    }
+  ],
+  "fade_item": [
+    {
+      "name": "Fade/Time",
+      "format": "bmp"
+    }
+  ]
+}

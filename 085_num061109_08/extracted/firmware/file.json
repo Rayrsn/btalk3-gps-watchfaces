@@ -1,0 +1,27 @@
+{
+    "item": [
+      {
+        "name": "Hours",
+        "format": "bmp"
+      },
+	  {
+        "name": "Minutes",
+        "format": "bmp"
+      },
+	  {
+        "name": "Week",
+        "format": "png"
+      }
+    ],
+	"fade_item": [
+	  {
+      "name": "Fade/Hours",
+      "format": "bmp"
+    },
+  {
+      "name": "Fade/Minutes",
+      "format": "bmp"
+    }
+	]
+ }
+  

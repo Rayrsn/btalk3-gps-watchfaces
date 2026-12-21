@@ -1,0 +1,43 @@
+{
+    "item": [
+      {
+        "name": "Data",
+        "format": "png"
+      },
+	  {
+        "name": "Day",
+        "format": "png"
+      },
+	  {
+        "name": "Hours",
+        "format": "png"
+      },
+	  {
+        "name": "Minutes",
+        "format": "png"
+      },
+	  {
+        "name": "Week",
+        "format": "png"
+      },
+	  {
+        "name": "Month",
+        "format": "png"
+      },
+	  {
+        "name": "battery",
+        "format": "png"
+      }
+    ],
+	"fade_item": [
+    {
+		"name": "Fade/Minutes",
+		"format": "png"
+	},
+	{
+		"name": "Fade/Hours",
+		"format": "png"
+	}
+	]
+ }
+  

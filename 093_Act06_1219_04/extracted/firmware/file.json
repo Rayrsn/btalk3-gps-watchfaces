@@ -1,0 +1,43 @@
+{
+  "item": [
+	  {
+      "name": "Battery",
+      "format": "png"
+    },
+    {
+      "name": "Date",
+      "format": "png"
+    },
+    {
+      "name": "Electricity",
+      "format": "png"
+    },
+    {
+      "name": "Hours",
+      "format": "png"
+    },
+    {
+      "name": "Minutes",
+      "format": "png"
+    },
+    {
+      "name": "Month",
+      "format": "png"
+    },
+    {
+      "name": "Week",
+      "format": "png"
+    }
+    ],
+	"fade_item": [
+    {
+      "name": "Fade/Hours",
+      "format": "png"
+    },
+    {
+      "name": "Fade/Minutes",
+      "format": "png"
+    }
+	]
+ }
+  

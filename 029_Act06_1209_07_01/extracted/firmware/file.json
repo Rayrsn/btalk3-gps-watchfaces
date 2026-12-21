@@ -1,0 +1,31 @@
+{
+  "item": [
+	  {
+      "name": "Data",
+      "format": "png"
+    },
+    {
+      "name": "Batteries",
+      "format": "png"
+    },
+    {
+      "name": "Electricity",
+      "format": "png"
+    },
+    {
+      "name": "Time",
+      "format": "png"
+    },
+    {
+      "name": "Week",
+      "format": "png"
+    }
+    ],
+	"fade_item": [
+    {
+      "name": "Time",
+      "format": "png"
+    }
+	]
+ }
+  

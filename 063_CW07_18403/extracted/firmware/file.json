@@ -1,0 +1,23 @@
+{
+    "item": [
+      {
+        "name": "Time",
+        "format": "png"
+      },
+	   {
+        "name": "Data",
+        "format": "png"
+      },
+	   {
+        "name": "Battery",
+        "format": "png"
+      }
+    ],
+  "fade_item": [
+      {
+        "name": "Fade/Time",
+        "format": "png"
+      }
+    ]
+  }
+  

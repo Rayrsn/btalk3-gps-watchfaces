@@ -1,0 +1,99 @@
+{
+	"frame_version": 1,
+	"dial_version": 1,
+	"name": "num061109_08",
+	"preview": "preview_0565.bmp",
+	"dial_type": 6,
+	"resolution_ratio": "466x466",
+	"platform": "ats3085c",
+	"size": 512,
+	"describe_name":"NO. Yellow",
+	"enable_pic_compress": 0,
+	"app_preview": "app_preview.png",
+	"item": [
+		{
+			"widget": "array",
+			"type": "week",
+			"x": 152,
+			"y": 401,
+			"w": 162,
+			"h": 32,
+			"count": 7,
+			"array_img": "Week"
+		},
+        {
+			"widget": "text",
+			"type": "hour",
+			"x": 65,
+			"y": 49,
+			"w": 312,
+			"h": 184,
+			"fontnum": 10,
+			"font": "Hours",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		},
+		{
+			"widget": "text",
+			"type": "min",
+			"x": 73,
+			"y": 241,
+			"w": 240,
+			"h": 144,
+			"fontnum": 10,
+			"font": "Minutes",
+			"min_numwidth": 2,
+			"enable_font": 0,
+			"align": "center"
+		},
+		{
+			"widget": "icon",
+			"type": "other",
+			"x": 293,
+			"y": 175,
+			"w": 116,
+			"h": 116,
+			"picture": "BG_8888.png"
+		},
+		{
+			"widget": "icon",
+			"type": "heart",
+			"serial_number" : 21,
+			"x": 293,
+			"y": 175,
+			"w": 116,
+			"h": 116,
+			"enable_click":1,
+			"picture": "heart_8888.png"		
+		}
+	],
+	"fade_item": [
+        {
+			"widget": "text",
+			"type": "hour",
+			"x": 65,
+			"y": 49,
+			"w": 312,
+			"h": 184,
+			"fontnum": 10,
+			"font": "Fade_Hours",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		},
+		{
+			"widget": "text",
+			"type": "min",
+			"x": 73,
+			"y": 241,
+			"w": 240,
+			"h": 144,
+			"fontnum": 10,
+			"font": "Fade_Minutes",
+			"min_numwidth": 2,
+			"enable_font": 0,
+			"align": "center"
+		}
+	]
+}

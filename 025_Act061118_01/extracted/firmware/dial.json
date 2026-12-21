@@ -1,0 +1,192 @@
+{
+	"frame_version": 1,
+	"dial_version": 1,
+	"name": "Act061118_01",
+	"preview": "preview_0565.bmp",
+	"dial_type": 1,
+	"resolution_ratio": "466x466",
+	"platform": "ats3085c",
+	"size": 416,
+	"describe_name":"Train",
+	"enable_pic_compress": 0,
+	"app_preview": "app_preview.png",
+	"item": [
+		{
+			"widget": "icon",
+			"type": "background",
+			"x": 0,
+			"y": 0,
+			"w": 466,
+			"h": 466,
+			"picture": "BG_0565.bmp"
+		},
+		{
+			"widget": "icon",
+			"type": "sport",
+			"serial_number" : 35,
+			"x": 81,
+			"y": 41,
+			"w": 150,
+			"h": 64,
+			"enable_click":1,
+			"picture": "Workout_8888.png"
+		},
+		{
+			"widget": "text",
+			"type": "day",
+			"x": 277,
+			"y": 49,
+			"w": 32,
+			"h": 20,
+			"fontnum": 10,
+			"font": "Day",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		},
+		{
+			"widget": "array",
+			"type": "month",
+			"x": 313,
+			"y": 49,
+			"w": 48,
+			"h": 22,
+			"count": 12,
+			"align": "center",
+			"array_img": "Month"
+		},
+		{
+			"widget": "array",
+			"type": "week",
+			"x": 239,
+			"y": 79,
+			"w": 138,
+			"h": 20,
+			"count": 7,
+			"align": "center",
+			"array_img": "Week"
+		},
+		{
+			"widget": "icon",
+			"type": "other",
+			"x": 40,
+			"y": 146,
+			"w": 24,
+			"h": 24,
+			"picture": "Steps_8888.png"
+		},
+		{
+			"widget": "text",
+			"type": "step",
+			"x": 66,
+			"y": 146,
+			"w": 90,
+			"h": 24,
+			"fontnum": 11,
+			"font": "Data",
+			"enable_font": 0,
+			"min_numwidth": 1,
+			"unit_count": 10,
+			"align": "left"
+		},
+		{
+			"widget": "icon",
+			"type": "other",
+			"x": 40,
+			"y": 186,
+			"w": 24,
+			"h": 24,
+			"picture": "Battery_8888.png"
+		},
+		{
+			"widget": "text",
+			"type": "battery",
+			"x": 66,
+			"y": 186,
+			"w": 70,
+			"h": 24,
+			"fontnum": 11,
+			"font": "battery",
+			"enable_font": 0,
+			"min_numwidth": 1,
+			"unit_count": 10,
+			"align": "left"
+		},
+		{
+			"widget": "icon",
+			"type": "other",
+			"x": 40,
+			"y": 226,
+			"w": 24,
+			"h": 24,
+			"picture": "Calories_8888.png"
+		},
+		{
+			"widget": "text",
+			"type": "calorie",
+			"x": 66,
+			"y": 226,
+			"w": 64,
+			"h": 24,
+			"fontnum": 11,
+			"font": "Data",
+			"enable_font": 0,
+			"min_numwidth": 1,
+			"align": "left"
+		},
+		{
+			"widget": "text",
+			"type": "hour",
+			"x": 160,
+			"y": 120,
+			"w": 260,
+			"h": 152,
+			"fontnum": 10,
+			"font": "Hours",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		},
+        {
+			"widget": "text",
+			"type": "min",
+			"x": 96,
+			"y": 280,
+			"w": 264,
+			"h": 152,
+			"fontnum": 10,
+			"font": "Minutes",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		}
+	],
+	"fade_item": [
+		{
+			"widget": "text",
+			"type": "hour",
+			"x": 160,
+			"y": 120,
+			"w": 260,
+			"h": 152,
+			"fontnum": 10,
+			"font": "Fade_Hours",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		},
+        {
+			"widget": "text",
+			"type": "min",
+			"x": 96,
+			"y": 280,
+			"w": 264,
+			"h": 152,
+			"fontnum": 10,
+			"font": "Fade_Minutes",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		}
+	]
+}

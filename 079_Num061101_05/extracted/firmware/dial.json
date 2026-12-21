@@ -1,0 +1,80 @@
+{
+	"frame_version": 1,
+	"dial_version": 2,
+	"name": "Num061101_05",
+	"preview": "preview_0565.bmp",
+	"dial_type": 1,
+	"resolution_ratio": "466x466",
+	"platform": "ats3085c",
+	"size": 768,
+	"describe_name":"Mellow Numerals",
+	"enable_pic_compress": 0,
+	"app_preview": "app_preview.png",
+	"item": [
+		{
+			"widget": "icon",
+			"type": "background",
+			"x": 0,
+			"y": 0,
+			"w": 466,
+			"h": 466,
+			"picture": "BG_0565.bmp"
+		},
+		{
+			"widget": "text",
+			"type": "hour",
+			"x": 70,
+			"y": 42,
+			"w": 320,
+			"h": 190,
+			"fontnum": 10,
+			"font": "Time",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		},
+        {
+			"widget": "text",
+			"type": "min",
+			"x": 70,
+			"y": 232,
+			"w": 320,
+			"h": 190,
+			"fontnum": 10,
+			"font": "Time",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"color":"#FFFFFF",
+			"display_opa":80,
+			"align": "center"
+		}
+	],
+	"fade_item": [
+		{
+			"widget": "text",
+			"type": "hour",
+			"x": 70,
+			"y": 42,
+			"w": 320,
+			"h": 190,
+			"fontnum": 10,
+			"font": "Fade_Time",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		},
+        {
+			"widget": "text",
+			"type": "min",
+			"x": 70,
+			"y": 232,
+			"w": 320,
+			"h": 190,
+			"fontnum": 10,
+			"font": "Fade_Time",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		}
+	]
+}

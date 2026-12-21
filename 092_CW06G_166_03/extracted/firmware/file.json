@@ -1,0 +1,32 @@
+{
+  "item": [
+    {
+      "name": "ddate",
+      "format": "png"
+    },
+    {
+      "name": "ldata",
+      "format": "png"
+    }
+   
+    ,
+    {
+      "name": "sdata",
+      "format": "png"
+    } ,
+    {
+      "name": "Time",
+      "format": "png"
+    } ,
+    {
+      "name": "Week",
+      "format": "png"
+    }
+  ],
+  "fade_item": [
+    {
+      "name": "Fade/Time",
+      "format": "bmp"
+    }
+  ]
+}

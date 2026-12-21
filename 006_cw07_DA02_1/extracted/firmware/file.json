@@ -1,0 +1,50 @@
+{
+  "item": [
+    {
+      "name": "Batteries",
+      "format": "png"
+    },
+    {
+      "name": "Date",
+      "format": "bmp"
+    },
+    {
+      "name": "Hour",
+      "format": "png"
+    },
+    {
+      "name": "Min",
+      "format": "png"
+    },
+    {
+      "name": "NumS",
+      "format": "png"
+    },
+    {
+      "name": "NumR",
+      "format": "png"
+    },
+    {
+      "name": "Week",
+      "format": "bmp"
+    },
+    {
+      "name": "Lowarc",
+      "format": "bmp"
+    },
+    {
+      "name": "Toparc",
+      "format": "bmp"
+    }
+  ],
+  "fade_item": [
+    {
+      "name": "Hour",
+      "format": "png"
+    },
+    {
+      "name": "Min",
+      "format": "png"
+    }
+  ]
+}

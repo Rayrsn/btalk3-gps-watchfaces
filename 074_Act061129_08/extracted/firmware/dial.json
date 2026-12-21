@@ -1,0 +1,161 @@
+{
+	"frame_version": 1,
+	"dial_version": 1,
+	"name": "Act061129_08",
+	"preview": "preview_0565.bmp",
+	"dial_type": 1,
+	"resolution_ratio": "466x466",
+	"platform": "ats3085c",
+	"size": 128,
+	"describe_name":"Aspirant",
+	"enable_pic_compress": 0,
+	"app_preview": "app_preview.png",
+	"item": [
+		{
+			"widget": "arc",
+			"type": "calorie",
+			"x": 1,
+			"y": 1,
+			"w": 464,
+			"h": 464,
+			"start_angle": 0,
+			"end_angle": 360,
+			"fgcolor":"#FE7048",
+			"bgcolor":"#33160E",
+			"radius": 40,
+			"arc_width": 40
+		},
+		{
+			"widget": "arc",
+			"type": "step",
+			"x": 49,
+			"y": 49,
+			"w": 368,
+			"h": 368,
+			"start_angle": 0,
+			"end_angle": 360,
+			"bgcolor":"#10291D",
+			"fgcolor":"#4FCC92",
+			"radius": 40,
+			"arc_width": 40
+		},
+		{
+			"widget": "icon",
+			"type": "other",
+			"x": 213,
+			"y": 1,
+			"w": 24,
+			"h": 24,
+			"picture": "Calories_8888.png"
+		},
+		{
+			"widget": "icon",
+			"type": "other",
+			"x": 213,
+			"y": 49,
+			"w": 24,
+			"h": 24,
+			"picture": "Step_icon_8888.png"
+		},
+		{
+			"widget": "text",
+			"type": "day",
+			"x": 168,
+			"y": 137,
+			"w": 44,
+			"h": 32,
+			"fontnum": 10,
+			"font": "Day",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"align": "center"
+		},
+		{
+			"widget": "array",
+			"type": "month",
+			"x": 228,
+			"y": 137,
+			"w": 66,
+			"h": 32,
+			"count": 12,
+			"array_img": "Month"
+		},
+		{
+			"widget": "text",
+			"type": "time",
+			"x": 108,
+			"y": 197,
+			"w": 248,
+			"h": 72,
+			"fontnum": 11,
+			"color":"#FFFFFF",
+			"font": "Time",
+			"enable_font": 0,
+			"min_numwidth": 5,
+			"align": "center"
+		},
+		{
+			"widget": "array",
+			"type": "week",
+			"x": 146,
+			"y": 297,
+			"w": 180,
+			"h": 40,
+			"count": 7,
+			"array_img": "Week"
+		}
+	],
+	"fade_item": [
+		{
+			"widget": "text",
+			"type": "day",
+			"x": 168,
+			"y": 137,
+			"w": 44,
+			"h": 32,
+			"fontnum": 10,
+			"font": "Day",
+			"enable_font": 0,
+			"min_numwidth": 2,
+			"display_opa": 20,
+			"align": "center"
+		},
+		{
+			"widget": "array",
+			"type": "month",
+			"x": 228,
+			"y": 137,
+			"w": 66,
+			"h": 32,
+			"count": 12,
+			"display_opa": 20,
+			"array_img": "Month"
+		},
+		{
+			"widget": "text",
+			"type": "time",
+			"x": 108,
+			"y": 197,
+			"w": 248,
+			"h": 72,
+			"fontnum": 11,
+			"color":"#FFFFFF",
+			"font": "Fade_Time",
+			"enable_font": 0,
+			"min_numwidth": 5,
+			"display_opa": 50,
+			"align": "center"
+		},
+		{
+			"widget": "array",
+			"type": "week",
+			"x": 146,
+			"y": 297,
+			"w": 180,
+			"h": 40,
+			"count": 7,
+			"display_opa": 20,
+			"array_img": "Week"
+		}
+	]
+}

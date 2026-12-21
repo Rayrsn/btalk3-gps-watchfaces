@@ -1,0 +1,152 @@
+{
+  "frame_version": 1,
+  "dial_version": 1,
+  "name": "CW07_3001_0201",
+  "preview": "preview_0565.bmp",
+  "dial_type": 1,
+  "resolution_ratio": "466x466",
+  "platform": "ats3085s",
+  "size": 128,
+  "enable_pic_compress": 0,
+  "app_preview": "app_preview.png",
+
+  "item": [
+    {
+      "widget": "icon",
+      "type": "background",
+      "x": 0,
+      "y": 0,
+      "w": 466,
+      "h": 466,
+      "picture": "bg_0565.bmp"
+    },
+    {
+      "widget": "array",
+      "type": "week",
+      "x": 284,
+      "y": 76,
+      "w": 102,
+      "h": 36,
+      "count": 7,
+      "array_img": "Week",
+      "color": "#8BE52E"
+    },
+    {
+      "widget": "text",
+      "type": "time",
+      "x": 162,
+      "y": 125,
+      "w": 264,
+      "h": 68,
+      "fontnum": 11,
+      "unit_count": 10,
+      "font": "Time",
+      "enable_font": 0,
+      "min_numwidth": 5,
+      "align": "center"
+    },
+
+    {
+      "widget": "icon",
+      "type": "step",
+      "x": 54,
+      "y": 308,
+      "w": 64,
+      "h": 24,
+      "color": "#8BE52E",
+      "picture": "Steps_8888.png"
+    },
+    {
+      "widget": "icon",
+      "type": "calorie",
+      "x": 188,
+      "y": 356,
+      "w": 48,
+      "h": 24,
+      "color": "#8BE52E",
+      "picture": "Kcal_8888.png"
+    },
+    {
+      "widget": "array",
+      "type": "distance",
+      "x": 326,
+      "y": 384,
+      "w": 36,
+      "h": 24,
+      "color": "#8BE52E",
+      "count": 2,
+      "array_img": "units"
+    },
+    {
+      "widget": "text",
+      "type": "calorie",
+      "x": 166,
+      "y": 328,
+      "w": 92,
+      "h": 28,
+      "fontnum": 12,
+      "font": "Data",
+      "enable_font": 0,
+      "min_numwidth": 1,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "step",
+      "x": 32,
+      "y": 280,
+      "w": 112,
+      "h": 28,
+      "fontnum": 12,
+      "font": "Data",
+      "unit_count": 10,
+      "enable_font": 0,
+      "min_numwidth": 1,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "distance",
+      "x": 298,
+      "y": 356,
+      "w": 92,
+      "h": 28,
+      "fontnum": 12,
+      "font": "Data",
+      "enable_font": 0,
+      "unit_count": 11,
+      "min_numwidth": 1,
+      "align": "center"
+    }
+  ],
+
+  "fade_item": [
+    {
+      "widget": "array",
+      "type": "week",
+      "x": 284,
+      "y": 76,
+      "w": 102,
+      "h": 36,
+      "count": 7,
+      "array_img": "Week",
+      "color": "#8BE52E",
+      "display_opa": 30
+    },
+    {
+      "widget": "text",
+      "type": "time",
+      "x": 162,
+      "y": 125,
+      "w": 264,
+      "h": 68,
+      "fontnum": 11,
+      "unit_count": 10,
+      "font": "Time",
+      "enable_font": 0,
+      "min_numwidth": 5,
+      "align": "center",
+      "display_opa": 30
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "item": [
+  {
+      "name": "Calories",
+      "format": "png"
+    },
+    {
+      "name": "Day",
+      "format": "png"
+    },
+  {
+      "name": "Step",
+      "format": "png"
+    },
+    {
+      "name": "Apm",
+      "format": "png"
+    },
+  {
+      "name": "Week",
+      "format": "png"
+    }
+  ],
+"fade_item": [
+  {
+    "name": "Fade",
+    "format": "png"
+  }
+]
+}
