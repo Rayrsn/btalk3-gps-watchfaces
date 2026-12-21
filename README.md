@@ -1,13 +1,13 @@
 # Zeblaze Btalk 3 GPS Watch Faces
 
-Archive of **142** watch face entries (**30 custom** + **112 stock**) for the **Zeblaze Btalk 3 GPS** (`466×466`, Actions `ATS3085S` / Creek OS, firmware ID `4058`).
+Archive of **150** watch face entries (**38 custom** + **112 stock**) for the **Zeblaze Btalk 3 GPS** (`466×466`, Actions `ATS3085S` / Creek OS, firmware ID `4058`).
 
 - **Catalog index:** [`catalog.json`](catalog.json)
 - **Folders:**
   - `custom/` — Original watch faces created for Krono
   - `stock/` — Official Zeblaze / Creek stock watch faces
 
-## Custom Watch Faces (30)
+## Custom Watch Faces (38)
 
 | # | Preview | Name | File | Type | Size | Package |
 | ---: | :---: | :--- | :--- | :--- | ---: | :--- |
@@ -41,6 +41,14 @@ Archive of **142** watch face entries (**30 custom** + **112 stock**) for the **
 | 28 | <img src="custom/Krono_GalaxyStretched_01/preview.png" width="64" alt="Krono Stretched" /> | **Krono Stretched** | `Krono_GalaxyStretched_01` | Fun | 382 KB | [folder](custom/Krono_GalaxyStretched_01/) |
 | 29 | <img src="custom/Krono_GalaxyDash_01/preview.png" width="64" alt="Krono Info Brick" /> | **Krono Info Brick** | `Krono_GalaxyDash_01` | Classic | 83 KB | [folder](custom/Krono_GalaxyDash_01/) |
 | 30 | <img src="custom/Krono_GalaxyPerpetual_01/preview.png" width="64" alt="Krono Perpetual" /> | **Krono Perpetual** | `Krono_GalaxyPerpetual_01` | Analog | 166 KB | [folder](custom/Krono_GalaxyPerpetual_01/) |
+| 31 | <img src="custom/Krono_Flow_01/preview.png" width="64" alt="Krono Flow" /> | **Krono Flow** | `Krono_Flow_01` | Classic | 545 KB | [folder](custom/Krono_Flow_01/) |
+| 32 | <img src="custom/Krono_Flux_01/preview.png" width="64" alt="Krono Flux" /> | **Krono Flux** | `Krono_Flux_01` | Classic | 105 KB | [folder](custom/Krono_Flux_01/) |
+| 33 | <img src="custom/Krono_Mickey_01/preview.png" width="64" alt="Krono Classic Mouse" /> | **Krono Classic Mouse** | `Krono_Mickey_01` | Analog | 106 KB | [folder](custom/Krono_Mickey_01/) |
+| 34 | <img src="custom/Krono_Minnie_01/preview.png" width="64" alt="Krono Polka Mouse" /> | **Krono Polka Mouse** | `Krono_Minnie_01` | Analog | 118 KB | [folder](custom/Krono_Minnie_01/) |
+| 35 | <img src="custom/Krono_NumDuo_01/preview.png" width="64" alt="Krono Numerals Duo" /> | **Krono Numerals Duo** | `Krono_NumDuo_01` | Classic | 122 KB | [folder](custom/Krono_NumDuo_01/) |
+| 36 | <img src="custom/Krono_NumMono_01/preview.png" width="64" alt="Krono Numerals Mono" /> | **Krono Numerals Mono** | `Krono_NumMono_01` | Analog | 87 KB | [folder](custom/Krono_NumMono_01/) |
+| 37 | <img src="custom/Krono_Typograph_01/preview.png" width="64" alt="Krono Typograph" /> | **Krono Typograph** | `Krono_Typograph_01` | Analog | 110 KB | [folder](custom/Krono_Typograph_01/) |
+| 38 | <img src="custom/Krono_UnityLights_01/preview.png" width="64" alt="Krono Unity Lights" /> | **Krono Unity Lights** | `Krono_UnityLights_01` | Analog | 169 KB | [folder](custom/Krono_UnityLights_01/) |
 
 ## Stock Watch Faces (112)
 

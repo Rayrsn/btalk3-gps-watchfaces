@@ -1,0 +1,77 @@
+{
+  "frame_version": 1,
+  "dial_version": 1,
+  "name": "Krono_NumDuo_01",
+  "preview": "preview_0565.bmp",
+  "dial_type": 1,
+  "resolution_ratio": "466x466",
+  "platform": "ats3085s",
+  "size": 160,
+  "describe_name": "Krono Numerals Duo",
+  "enable_pic_compress": 0,
+  "item": [
+    {
+      "widget": "icon",
+      "type": "background",
+      "x": 0,
+      "y": 0,
+      "w": 466,
+      "h": 466,
+      "picture": "BG_0565.bmp"
+    },
+    {
+      "widget": "text",
+      "type": "hour",
+      "x": 129,
+      "y": 70,
+      "w": 208,
+      "h": 152,
+      "fontnum": 10,
+      "font": "Hr",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "min",
+      "x": 129,
+      "y": 240,
+      "w": 208,
+      "h": 152,
+      "fontnum": 10,
+      "font": "Mn",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    }
+  ],
+  "fade_item": [
+    {
+      "widget": "text",
+      "type": "hour",
+      "x": 129,
+      "y": 70,
+      "w": 208,
+      "h": 152,
+      "fontnum": 10,
+      "font": "Hr",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "min",
+      "x": 129,
+      "y": 240,
+      "w": 208,
+      "h": 152,
+      "fontnum": 10,
+      "font": "Mn",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    }
+  ]
+}
