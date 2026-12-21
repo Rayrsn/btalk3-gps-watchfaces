@@ -1,5 +1,18 @@
 [
   {
+    "id": "custom-krono-orbital-01",
+    "name": "Krono Orbital",
+    "fileName": "Krono_Orbital_01",
+    "type": 2,
+    "packageSize": 197,
+    "dialVersion": "1",
+    "folder": "113_Krono_Orbital_01",
+    "hasZip": true,
+    "hasPreview": true,
+    "zipBytes": 228338,
+    "error": null
+  },
+  {
     "id": 1848640470576324609,
     "name": "Photo Watch Face",
     "fileName": "photo",
