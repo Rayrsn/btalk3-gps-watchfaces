@@ -1,0 +1,126 @@
+{
+  "frame_version": 1,
+  "dial_version": 1,
+  "name": "Krono_SolarDial_01",
+  "preview": "preview_0565.bmp",
+  "dial_type": 1,
+  "resolution_ratio": "466x466",
+  "platform": "ats3085s",
+  "size": 150,
+  "describe_name": "Krono Solar Horizon",
+  "enable_pic_compress": 0,
+  "item": [
+    {
+      "widget": "icon",
+      "type": "background",
+      "x": 0,
+      "y": 0,
+      "w": 466,
+      "h": 466,
+      "picture": "BG_0565.bmp"
+    },
+    {
+      "widget": "array",
+      "type": "week",
+      "x": 175,
+      "y": 139,
+      "w": 72,
+      "h": 26,
+      "count": 7,
+      "array_img": "Week"
+    },
+    {
+      "widget": "text",
+      "type": "day",
+      "x": 251,
+      "y": 139,
+      "w": 38,
+      "h": 26,
+      "fontnum": 10,
+      "font": "Sm",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "hour",
+      "x": 82,
+      "y": 187,
+      "w": 128,
+      "h": 96,
+      "fontnum": 10,
+      "font": "Hr",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "min",
+      "x": 256,
+      "y": 187,
+      "w": 128,
+      "h": 96,
+      "fontnum": 10,
+      "font": "Hr",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "battery",
+      "x": 114,
+      "y": 313,
+      "w": 76,
+      "h": 26,
+      "fontnum": 11,
+      "font": "Sm",
+      "unit_count": 10,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "step",
+      "x": 266,
+      "y": 313,
+      "w": 96,
+      "h": 26,
+      "fontnum": 10,
+      "font": "Sm",
+      "min_numwidth": 1,
+      "enable_font": 0,
+      "align": "center"
+    }
+  ],
+  "fade_item": [
+    {
+      "widget": "text",
+      "type": "hour",
+      "x": 82,
+      "y": 187,
+      "w": 128,
+      "h": 96,
+      "fontnum": 10,
+      "font": "Hr",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "min",
+      "x": 256,
+      "y": 187,
+      "w": 128,
+      "h": 96,
+      "fontnum": 10,
+      "font": "Hr",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    }
+  ]
+}

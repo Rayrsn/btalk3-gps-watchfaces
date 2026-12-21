@@ -1,13 +1,13 @@
 # Zeblaze Btalk 3 GPS Watch Faces
 
-Archive of **127** watch face entries (**15 custom** + **112 stock**) for the **Zeblaze Btalk 3 GPS** (`466×466`, Actions `ATS3085S` / Creek OS, firmware ID `4058`).
+Archive of **142** watch face entries (**30 custom** + **112 stock**) for the **Zeblaze Btalk 3 GPS** (`466×466`, Actions `ATS3085S` / Creek OS, firmware ID `4058`).
 
 - **Catalog index:** [`catalog.json`](catalog.json)
 - **Folders:**
   - `custom/` — Original watch faces created for Krono
   - `stock/` — Official Zeblaze / Creek stock watch faces
 
-## Custom Watch Faces (15)
+## Custom Watch Faces (30)
 
 | # | Preview | Name | File | Type | Size | Package |
 | ---: | :---: | :--- | :--- | :--- | ---: | :--- |
@@ -26,6 +26,21 @@ Archive of **127** watch face entries (**15 custom** + **112 stock**) for the **
 | 13 | <img src="custom/Krono_ChromeDuo_01/preview.png" width="64" alt="Krono Chrome Duo" /> | **Krono Chrome Duo** | `Krono_ChromeDuo_01` | Fun | 380 KB | [folder](custom/Krono_ChromeDuo_01/) |
 | 14 | <img src="custom/Krono_WireSlim_01/preview.png" width="64" alt="Krono Wire Slim" /> | **Krono Wire Slim** | `Krono_WireSlim_01` | Fun | 734 KB | [folder](custom/Krono_WireSlim_01/) |
 | 15 | <img src="custom/Krono_BrutalBlock_01/preview.png" width="64" alt="Krono Brutal Block" /> | **Krono Brutal Block** | `Krono_BrutalBlock_01` | Fun | 343 KB | [folder](custom/Krono_BrutalBlock_01/) |
+| 16 | <img src="custom/Krono_UltraWay_01/preview.png" width="64" alt="Krono Ultra Wayfinder" /> | **Krono Ultra Wayfinder** | `Krono_UltraWay_01` | Analog | 126 KB | [folder](custom/Krono_UltraWay_01/) |
+| 17 | <img src="custom/Krono_California_01/preview.png" width="64" alt="Krono California" /> | **Krono California** | `Krono_California_01` | Analog | 110 KB | [folder](custom/Krono_California_01/) |
+| 18 | <img src="custom/Krono_SolarDial_01/preview.png" width="64" alt="Krono Solar Horizon" /> | **Krono Solar Horizon** | `Krono_SolarDial_01` | Classic | 173 KB | [folder](custom/Krono_SolarDial_01/) |
+| 19 | <img src="custom/Krono_ModUltra_01/preview.png" width="64" alt="Krono Modular Ultra" /> | **Krono Modular Ultra** | `Krono_ModUltra_01` | Classic | 87 KB | [folder](custom/Krono_ModUltra_01/) |
+| 20 | <img src="custom/Krono_MetroChrono_01/preview.png" width="64" alt="Krono Metropolitan" /> | **Krono Metropolitan** | `Krono_MetroChrono_01` | Analog | 146 KB | [folder](custom/Krono_MetroChrono_01/) |
+| 21 | <img src="custom/Krono_PixelConcentric_01/preview.png" width="64" alt="Krono Concentric" /> | **Krono Concentric** | `Krono_PixelConcentric_01` | Classic | 130 KB | [folder](custom/Krono_PixelConcentric_01/) |
+| 22 | <img src="custom/Krono_PixelPilot_01/preview.png" width="64" alt="Krono Pilot Bold" /> | **Krono Pilot Bold** | `Krono_PixelPilot_01` | Analog | 59 KB | [folder](custom/Krono_PixelPilot_01/) |
+| 23 | <img src="custom/Krono_PixelBigTime_01/preview.png" width="64" alt="Krono Big Time" /> | **Krono Big Time** | `Krono_PixelBigTime_01` | Classic | 127 KB | [folder](custom/Krono_PixelBigTime_01/) |
+| 24 | <img src="custom/Krono_PixelIndex_01/preview.png" width="64" alt="Krono Index" /> | **Krono Index** | `Krono_PixelIndex_01` | Analog | 75 KB | [folder](custom/Krono_PixelIndex_01/) |
+| 25 | <img src="custom/Krono_PixelActive_01/preview.png" width="64" alt="Krono Active Rings" /> | **Krono Active Rings** | `Krono_PixelActive_01` | Classic | 86 KB | [folder](custom/Krono_PixelActive_01/) |
+| 26 | <img src="custom/Krono_GalaxyUltra_01/preview.png" width="64" alt="Krono Ultra Info" /> | **Krono Ultra Info** | `Krono_GalaxyUltra_01` | Classic | 136 KB | [folder](custom/Krono_GalaxyUltra_01/) |
+| 27 | <img src="custom/Krono_GalaxyProAnalog_01/preview.png" width="64" alt="Krono Pro Analog" /> | **Krono Pro Analog** | `Krono_GalaxyProAnalog_01` | Analog | 111 KB | [folder](custom/Krono_GalaxyProAnalog_01/) |
+| 28 | <img src="custom/Krono_GalaxyStretched_01/preview.png" width="64" alt="Krono Stretched" /> | **Krono Stretched** | `Krono_GalaxyStretched_01` | Fun | 382 KB | [folder](custom/Krono_GalaxyStretched_01/) |
+| 29 | <img src="custom/Krono_GalaxyDash_01/preview.png" width="64" alt="Krono Info Brick" /> | **Krono Info Brick** | `Krono_GalaxyDash_01` | Classic | 83 KB | [folder](custom/Krono_GalaxyDash_01/) |
+| 30 | <img src="custom/Krono_GalaxyPerpetual_01/preview.png" width="64" alt="Krono Perpetual" /> | **Krono Perpetual** | `Krono_GalaxyPerpetual_01` | Analog | 166 KB | [folder](custom/Krono_GalaxyPerpetual_01/) |
 
 ## Stock Watch Faces (112)
 

@@ -1,0 +1,30 @@
+{
+  "item": [
+    {
+      "name": "Hr",
+      "format": "png"
+    },
+    {
+      "name": "Mn",
+      "format": "png"
+    },
+    {
+      "name": "Sm",
+      "format": "png"
+    },
+    {
+      "name": "Week",
+      "format": "png"
+    }
+  ],
+  "fade_item": [
+    {
+      "name": "Hr",
+      "format": "png"
+    },
+    {
+      "name": "Mn",
+      "format": "png"
+    }
+  ]
+}

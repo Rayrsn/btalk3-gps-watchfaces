@@ -1,0 +1,143 @@
+{
+  "frame_version": 1,
+  "dial_version": 1,
+  "name": "Krono_PixelBigTime_01",
+  "preview": "preview_0565.bmp",
+  "dial_type": 1,
+  "resolution_ratio": "466x466",
+  "platform": "ats3085s",
+  "size": 150,
+  "describe_name": "Krono Big Time",
+  "enable_pic_compress": 0,
+  "item": [
+    {
+      "widget": "icon",
+      "type": "background",
+      "x": 0,
+      "y": 0,
+      "w": 466,
+      "h": 466,
+      "picture": "BG_0565.bmp"
+    },
+    {
+      "widget": "arc",
+      "type": "step",
+      "x": 12,
+      "y": 12,
+      "w": 442,
+      "h": 442,
+      "start_angle": 132,
+      "end_angle": 228,
+      "fgcolor": "#A78BFA",
+      "bgcolor": "#1C162E",
+      "radius": 8,
+      "arc_width": 8,
+      "mode": 0
+    },
+    {
+      "widget": "arc",
+      "type": "battery",
+      "x": 12,
+      "y": 12,
+      "w": 442,
+      "h": 442,
+      "start_angle": 312,
+      "end_angle": 408,
+      "fgcolor": "#EDE9FE",
+      "bgcolor": "#1C1A28",
+      "radius": 8,
+      "arc_width": 8,
+      "mode": 0
+    },
+    {
+      "widget": "array",
+      "type": "week",
+      "x": 175,
+      "y": 41,
+      "w": 72,
+      "h": 26,
+      "count": 7,
+      "array_img": "Week"
+    },
+    {
+      "widget": "text",
+      "type": "day",
+      "x": 251,
+      "y": 41,
+      "w": 38,
+      "h": 26,
+      "fontnum": 10,
+      "font": "Sm",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "hour",
+      "x": 143,
+      "y": 94,
+      "w": 180,
+      "h": 124,
+      "fontnum": 10,
+      "font": "Hr",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "min",
+      "x": 143,
+      "y": 240,
+      "w": 180,
+      "h": 124,
+      "fontnum": 10,
+      "font": "Mn",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "step",
+      "x": 185,
+      "y": 399,
+      "w": 96,
+      "h": 26,
+      "fontnum": 10,
+      "font": "Sm",
+      "min_numwidth": 1,
+      "enable_font": 0,
+      "align": "center"
+    }
+  ],
+  "fade_item": [
+    {
+      "widget": "text",
+      "type": "hour",
+      "x": 143,
+      "y": 94,
+      "w": 180,
+      "h": 124,
+      "fontnum": 10,
+      "font": "Hr",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    },
+    {
+      "widget": "text",
+      "type": "min",
+      "x": 143,
+      "y": 240,
+      "w": 180,
+      "h": 124,
+      "fontnum": 10,
+      "font": "Mn",
+      "min_numwidth": 2,
+      "enable_font": 0,
+      "align": "center"
+    }
+  ]
+}
