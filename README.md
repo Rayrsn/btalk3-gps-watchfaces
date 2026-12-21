@@ -41,7 +41,7 @@ Archive of **150** watch face entries (**38 custom** + **112 stock**) for the **
 | 28 | <img src="custom/Krono_GalaxyStretched_01/preview.png" width="64" alt="Krono Stretched" /> | **Krono Stretched** | `Krono_GalaxyStretched_01` | Fun | 382 KB | [folder](custom/Krono_GalaxyStretched_01/) |
 | 29 | <img src="custom/Krono_GalaxyDash_01/preview.png" width="64" alt="Krono Info Brick" /> | **Krono Info Brick** | `Krono_GalaxyDash_01` | Classic | 83 KB | [folder](custom/Krono_GalaxyDash_01/) |
 | 30 | <img src="custom/Krono_GalaxyPerpetual_01/preview.png" width="64" alt="Krono Perpetual" /> | **Krono Perpetual** | `Krono_GalaxyPerpetual_01` | Analog | 166 KB | [folder](custom/Krono_GalaxyPerpetual_01/) |
-| 31 | <img src="custom/Krono_Flow_01/preview.png" width="64" alt="Krono Flow" /> | **Krono Flow** | `Krono_Flow_01` | Classic | 545 KB | [folder](custom/Krono_Flow_01/) |
+| 31 | <img src="custom/Krono_Flow_01/preview.png" width="64" alt="Krono Flow" /> | **Krono Flow** | `Krono_Flow_01` | Classic | 965 KB | [folder](custom/Krono_Flow_01/) |
 | 32 | <img src="custom/Krono_Flux_01/preview.png" width="64" alt="Krono Flux" /> | **Krono Flux** | `Krono_Flux_01` | Classic | 105 KB | [folder](custom/Krono_Flux_01/) |
 | 33 | <img src="custom/Krono_Mickey_01/preview.png" width="64" alt="Krono Classic Mouse" /> | **Krono Classic Mouse** | `Krono_Mickey_01` | Analog | 106 KB | [folder](custom/Krono_Mickey_01/) |
 | 34 | <img src="custom/Krono_Minnie_01/preview.png" width="64" alt="Krono Polka Mouse" /> | **Krono Polka Mouse** | `Krono_Minnie_01` | Analog | 118 KB | [folder](custom/Krono_Minnie_01/) |

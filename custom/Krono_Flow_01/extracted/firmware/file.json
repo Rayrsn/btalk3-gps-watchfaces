@@ -1,22 +1,21 @@
 {
   "item": [
     {
-      "name": "Hr",
+      "name": "hourhi",
       "format": "png"
     },
     {
-      "name": "Mn",
+      "name": "hourlo",
+      "format": "png"
+    },
+    {
+      "name": "minhi",
+      "format": "png"
+    },
+    {
+      "name": "minlo",
       "format": "png"
     }
   ],
-  "fade_item": [
-    {
-      "name": "Hr",
-      "format": "png"
-    },
-    {
-      "name": "Mn",
-      "format": "png"
-    }
-  ]
+  "fade_item": []
 }

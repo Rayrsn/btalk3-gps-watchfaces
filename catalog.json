@@ -484,7 +484,7 @@
     "name": "Krono Flow",
     "fileName": "Krono_Flow_01",
     "type": 1,
-    "packageSize": 545,
+    "packageSize": 965,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_Flow_01",
@@ -492,7 +492,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 558413,
+    "zipBytes": 988184,
     "error": null
   },
   {
