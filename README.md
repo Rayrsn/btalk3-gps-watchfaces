@@ -11,51 +11,51 @@ Archive of **157** watch face entries (**45 custom** + **112 stock**) for the **
 
 | # | Preview | Name | File | Type | Size | Package |
 | ---: | :---: | :--- | :--- | :--- | ---: | :--- |
-| 1 | <img src="custom/Krono_Orbital_01/preview.png" width="64" alt="Krono Orbital" /> | **Krono Orbital** | `Krono_Orbital_01` | Analog | 231 KB | [folder](custom/Krono_Orbital_01/) |
-| 2 | <img src="custom/Krono_Bauhaus_01/preview.png" width="64" alt="Krono Bauhaus" /> | **Krono Bauhaus** | `Krono_Bauhaus_01` | Analog | 150 KB | [folder](custom/Krono_Bauhaus_01/) |
-| 3 | <img src="custom/Krono_CyberHUD_01/preview.png" width="64" alt="Krono Cyber HUD" /> | **Krono Cyber HUD** | `Krono_CyberHUD_01` | Classic | 178 KB | [folder](custom/Krono_CyberHUD_01/) |
-| 4 | <img src="custom/Krono_Solaris_01/preview.png" width="64" alt="Krono Solaris" /> | **Krono Solaris** | `Krono_Solaris_01` | Analog | 178 KB | [folder](custom/Krono_Solaris_01/) |
+| 1 | <img src="custom/Krono_Orbital_01/preview.png" width="64" alt="Krono Orbital" /> | **Krono Orbital** | `Krono_Orbital_01` | Analog | 229 KB | [folder](custom/Krono_Orbital_01/) |
+| 2 | <img src="custom/Krono_Bauhaus_01/preview.png" width="64" alt="Krono Bauhaus" /> | **Krono Bauhaus** | `Krono_Bauhaus_01` | Analog | 149 KB | [folder](custom/Krono_Bauhaus_01/) |
+| 3 | <img src="custom/Krono_CyberHUD_01/preview.png" width="64" alt="Krono Cyber HUD" /> | **Krono Cyber HUD** | `Krono_CyberHUD_01` | Classic | 177 KB | [folder](custom/Krono_CyberHUD_01/) |
+| 4 | <img src="custom/Krono_Solaris_01/preview.png" width="64" alt="Krono Solaris" /> | **Krono Solaris** | `Krono_Solaris_01` | Analog | 176 KB | [folder](custom/Krono_Solaris_01/) |
 | 5 | <img src="custom/Krono_FieldTac_01/preview.png" width="64" alt="Krono Field Tactical" /> | **Krono Field Tactical** | `Krono_FieldTac_01` | Analog | 124 KB | [folder](custom/Krono_FieldTac_01/) |
-| 6 | <img src="custom/Krono_NeonPulse_01/preview.png" width="64" alt="Krono Neon Pulse" /> | **Krono Neon Pulse** | `Krono_NeonPulse_01` | Classic | 162 KB | [folder](custom/Krono_NeonPulse_01/) |
+| 6 | <img src="custom/Krono_NeonPulse_01/preview.png" width="64" alt="Krono Neon Pulse" /> | **Krono Neon Pulse** | `Krono_NeonPulse_01` | Classic | 161 KB | [folder](custom/Krono_NeonPulse_01/) |
 | 7 | <img src="custom/Krono_Monolith_01/preview.png" width="64" alt="Krono Monolith" /> | **Krono Monolith** | `Krono_Monolith_01` | Classic | 128 KB | [folder](custom/Krono_Monolith_01/) |
-| 8 | <img src="custom/Krono_Abyss300_01/preview.png" width="64" alt="Krono Abyss 300" /> | **Krono Abyss 300** | `Krono_Abyss300_01` | Analog | 112 KB | [folder](custom/Krono_Abyss300_01/) |
-| 9 | <img src="custom/Krono_Terminal_01/preview.png" width="64" alt="Krono Terminal" /> | **Krono Terminal** | `Krono_Terminal_01` | Classic | 116 KB | [folder](custom/Krono_Terminal_01/) |
-| 10 | <img src="custom/Krono_Eclipse_01/preview.png" width="64" alt="Krono Eclipse" /> | **Krono Eclipse** | `Krono_Eclipse_01` | Analog | 150 KB | [folder](custom/Krono_Eclipse_01/) |
+| 8 | <img src="custom/Krono_Abyss300_01/preview.png" width="64" alt="Krono Abyss 300" /> | **Krono Abyss 300** | `Krono_Abyss300_01` | Analog | 111 KB | [folder](custom/Krono_Abyss300_01/) |
+| 9 | <img src="custom/Krono_Terminal_01/preview.png" width="64" alt="Krono Terminal" /> | **Krono Terminal** | `Krono_Terminal_01` | Classic | 115 KB | [folder](custom/Krono_Terminal_01/) |
+| 10 | <img src="custom/Krono_Eclipse_01/preview.png" width="64" alt="Krono Eclipse" /> | **Krono Eclipse** | `Krono_Eclipse_01` | Analog | 149 KB | [folder](custom/Krono_Eclipse_01/) |
 | 11 | <img src="custom/Krono_PopFull_01/preview.png" width="64" alt="Krono Pop Full" /> | **Krono Pop Full** | `Krono_PopFull_01` | Fun | 330 KB | [folder](custom/Krono_PopFull_01/) |
 | 12 | <img src="custom/Krono_VogueSlim_01/preview.png" width="64" alt="Krono Vogue Slim" /> | **Krono Vogue Slim** | `Krono_VogueSlim_01` | Fun | 478 KB | [folder](custom/Krono_VogueSlim_01/) |
 | 13 | <img src="custom/Krono_ChromeDuo_01/preview.png" width="64" alt="Krono Chrome Duo" /> | **Krono Chrome Duo** | `Krono_ChromeDuo_01` | Fun | 380 KB | [folder](custom/Krono_ChromeDuo_01/) |
-| 14 | <img src="custom/Krono_WireSlim_01/preview.png" width="64" alt="Krono Wire Slim" /> | **Krono Wire Slim** | `Krono_WireSlim_01` | Fun | 734 KB | [folder](custom/Krono_WireSlim_01/) |
+| 14 | <img src="custom/Krono_WireSlim_01/preview.png" width="64" alt="Krono Wire Slim" /> | **Krono Wire Slim** | `Krono_WireSlim_01` | Fun | 733 KB | [folder](custom/Krono_WireSlim_01/) |
 | 15 | <img src="custom/Krono_BrutalBlock_01/preview.png" width="64" alt="Krono Brutal Block" /> | **Krono Brutal Block** | `Krono_BrutalBlock_01` | Fun | 343 KB | [folder](custom/Krono_BrutalBlock_01/) |
-| 16 | <img src="custom/Krono_UltraWay_01/preview.png" width="64" alt="Krono Ultra Wayfinder" /> | **Krono Ultra Wayfinder** | `Krono_UltraWay_01` | Analog | 126 KB | [folder](custom/Krono_UltraWay_01/) |
-| 17 | <img src="custom/Krono_California_01/preview.png" width="64" alt="Krono California" /> | **Krono California** | `Krono_California_01` | Analog | 110 KB | [folder](custom/Krono_California_01/) |
-| 18 | <img src="custom/Krono_SolarDial_01/preview.png" width="64" alt="Krono Solar Horizon" /> | **Krono Solar Horizon** | `Krono_SolarDial_01` | Classic | 173 KB | [folder](custom/Krono_SolarDial_01/) |
-| 19 | <img src="custom/Krono_ModUltra_01/preview.png" width="64" alt="Krono Modular Ultra" /> | **Krono Modular Ultra** | `Krono_ModUltra_01` | Classic | 87 KB | [folder](custom/Krono_ModUltra_01/) |
-| 20 | <img src="custom/Krono_MetroChrono_01/preview.png" width="64" alt="Krono Metropolitan" /> | **Krono Metropolitan** | `Krono_MetroChrono_01` | Analog | 146 KB | [folder](custom/Krono_MetroChrono_01/) |
-| 21 | <img src="custom/Krono_PixelConcentric_01/preview.png" width="64" alt="Krono Concentric" /> | **Krono Concentric** | `Krono_PixelConcentric_01` | Classic | 130 KB | [folder](custom/Krono_PixelConcentric_01/) |
-| 22 | <img src="custom/Krono_PixelPilot_01/preview.png" width="64" alt="Krono Pilot Bold" /> | **Krono Pilot Bold** | `Krono_PixelPilot_01` | Analog | 59 KB | [folder](custom/Krono_PixelPilot_01/) |
+| 16 | <img src="custom/Krono_UltraWay_01/preview.png" width="64" alt="Krono Ultra Wayfinder" /> | **Krono Ultra Wayfinder** | `Krono_UltraWay_01` | Analog | 125 KB | [folder](custom/Krono_UltraWay_01/) |
+| 17 | <img src="custom/Krono_California_01/preview.png" width="64" alt="Krono California" /> | **Krono California** | `Krono_California_01` | Analog | 109 KB | [folder](custom/Krono_California_01/) |
+| 18 | <img src="custom/Krono_SolarDial_01/preview.png" width="64" alt="Krono Solar Horizon" /> | **Krono Solar Horizon** | `Krono_SolarDial_01` | Classic | 172 KB | [folder](custom/Krono_SolarDial_01/) |
+| 19 | <img src="custom/Krono_ModUltra_01/preview.png" width="64" alt="Krono Modular Ultra" /> | **Krono Modular Ultra** | `Krono_ModUltra_01` | Classic | 86 KB | [folder](custom/Krono_ModUltra_01/) |
+| 20 | <img src="custom/Krono_MetroChrono_01/preview.png" width="64" alt="Krono Metropolitan" /> | **Krono Metropolitan** | `Krono_MetroChrono_01` | Analog | 145 KB | [folder](custom/Krono_MetroChrono_01/) |
+| 21 | <img src="custom/Krono_PixelConcentric_01/preview.png" width="64" alt="Krono Concentric" /> | **Krono Concentric** | `Krono_PixelConcentric_01` | Classic | 129 KB | [folder](custom/Krono_PixelConcentric_01/) |
+| 22 | <img src="custom/Krono_PixelPilot_01/preview.png" width="64" alt="Krono Pilot Bold" /> | **Krono Pilot Bold** | `Krono_PixelPilot_01` | Analog | 58 KB | [folder](custom/Krono_PixelPilot_01/) |
 | 23 | <img src="custom/Krono_PixelBigTime_01/preview.png" width="64" alt="Krono Big Time" /> | **Krono Big Time** | `Krono_PixelBigTime_01` | Classic | 127 KB | [folder](custom/Krono_PixelBigTime_01/) |
 | 24 | <img src="custom/Krono_PixelIndex_01/preview.png" width="64" alt="Krono Index" /> | **Krono Index** | `Krono_PixelIndex_01` | Analog | 75 KB | [folder](custom/Krono_PixelIndex_01/) |
-| 25 | <img src="custom/Krono_PixelActive_01/preview.png" width="64" alt="Krono Active Rings" /> | **Krono Active Rings** | `Krono_PixelActive_01` | Classic | 86 KB | [folder](custom/Krono_PixelActive_01/) |
+| 25 | <img src="custom/Krono_PixelActive_01/preview.png" width="64" alt="Krono Active Rings" /> | **Krono Active Rings** | `Krono_PixelActive_01` | Classic | 85 KB | [folder](custom/Krono_PixelActive_01/) |
 | 26 | <img src="custom/Krono_GalaxyUltra_01/preview.png" width="64" alt="Krono Ultra Info" /> | **Krono Ultra Info** | `Krono_GalaxyUltra_01` | Classic | 136 KB | [folder](custom/Krono_GalaxyUltra_01/) |
 | 27 | <img src="custom/Krono_GalaxyProAnalog_01/preview.png" width="64" alt="Krono Pro Analog" /> | **Krono Pro Analog** | `Krono_GalaxyProAnalog_01` | Analog | 111 KB | [folder](custom/Krono_GalaxyProAnalog_01/) |
 | 28 | <img src="custom/Krono_GalaxyStretched_01/preview.png" width="64" alt="Krono Stretched" /> | **Krono Stretched** | `Krono_GalaxyStretched_01` | Fun | 382 KB | [folder](custom/Krono_GalaxyStretched_01/) |
 | 29 | <img src="custom/Krono_GalaxyDash_01/preview.png" width="64" alt="Krono Info Brick" /> | **Krono Info Brick** | `Krono_GalaxyDash_01` | Classic | 83 KB | [folder](custom/Krono_GalaxyDash_01/) |
-| 30 | <img src="custom/Krono_GalaxyPerpetual_01/preview.png" width="64" alt="Krono Perpetual" /> | **Krono Perpetual** | `Krono_GalaxyPerpetual_01` | Analog | 166 KB | [folder](custom/Krono_GalaxyPerpetual_01/) |
-| 31 | <img src="custom/Krono_Flow_01/preview.png" width="64" alt="Krono Flow" /> | **Krono Flow** | `Krono_Flow_01` | Classic | 965 KB | [folder](custom/Krono_Flow_01/) |
+| 30 | <img src="custom/Krono_GalaxyPerpetual_01/preview.png" width="64" alt="Krono Perpetual" /> | **Krono Perpetual** | `Krono_GalaxyPerpetual_01` | Analog | 165 KB | [folder](custom/Krono_GalaxyPerpetual_01/) |
+| 31 | <img src="custom/Krono_Flow_01/preview.png" width="64" alt="Krono Flow" /> | **Krono Flow** | `Krono_Flow_01` | Classic | 961 KB | [folder](custom/Krono_Flow_01/) |
 | 32 | <img src="custom/Krono_Flux_01/preview.png" width="64" alt="Krono Flux" /> | **Krono Flux** | `Krono_Flux_01` | Classic | 105 KB | [folder](custom/Krono_Flux_01/) |
-| 33 | <img src="custom/Krono_Mickey_01/preview.png" width="64" alt="Krono Classic Mouse" /> | **Krono Classic Mouse** | `Krono_Mickey_01` | Analog | 117 KB | [folder](custom/Krono_Mickey_01/) |
-| 34 | <img src="custom/Krono_Minnie_01/preview.png" width="64" alt="Krono Polka Mouse" /> | **Krono Polka Mouse** | `Krono_Minnie_01` | Analog | 140 KB | [folder](custom/Krono_Minnie_01/) |
-| 35 | <img src="custom/Krono_NumDuo_01/preview.png" width="64" alt="Krono Numerals Duo" /> | **Krono Numerals Duo** | `Krono_NumDuo_01` | Classic | 122 KB | [folder](custom/Krono_NumDuo_01/) |
+| 33 | <img src="custom/Krono_Mickey_01/preview.png" width="64" alt="Krono Classic Mouse" /> | **Krono Classic Mouse** | `Krono_Mickey_01` | Analog | 116 KB | [folder](custom/Krono_Mickey_01/) |
+| 34 | <img src="custom/Krono_Minnie_01/preview.png" width="64" alt="Krono Polka Mouse" /> | **Krono Polka Mouse** | `Krono_Minnie_01` | Analog | 139 KB | [folder](custom/Krono_Minnie_01/) |
+| 35 | <img src="custom/Krono_NumDuo_01/preview.png" width="64" alt="Krono Numerals Duo" /> | **Krono Numerals Duo** | `Krono_NumDuo_01` | Classic | 121 KB | [folder](custom/Krono_NumDuo_01/) |
 | 36 | <img src="custom/Krono_NumMono_01/preview.png" width="64" alt="Krono Numerals Mono" /> | **Krono Numerals Mono** | `Krono_NumMono_01` | Analog | 87 KB | [folder](custom/Krono_NumMono_01/) |
-| 37 | <img src="custom/Krono_Typograph_01/preview.png" width="64" alt="Krono Typograph" /> | **Krono Typograph** | `Krono_Typograph_01` | Analog | 110 KB | [folder](custom/Krono_Typograph_01/) |
-| 38 | <img src="custom/Krono_UnityLights_01/preview.png" width="64" alt="Krono Unity Lights" /> | **Krono Unity Lights** | `Krono_UnityLights_01` | Analog | 169 KB | [folder](custom/Krono_UnityLights_01/) |
-| 39 | <img src="custom/Krono_PipBoy3000_01/preview.png" width="64" alt="Krono Pip-Boy 3000" /> | **Krono Pip-Boy 3000** | `Krono_PipBoy3000_01` | Analog | 130 KB | [folder](custom/Krono_PipBoy3000_01/) |
+| 37 | <img src="custom/Krono_Typograph_01/preview.png" width="64" alt="Krono Typograph" /> | **Krono Typograph** | `Krono_Typograph_01` | Analog | 109 KB | [folder](custom/Krono_Typograph_01/) |
+| 38 | <img src="custom/Krono_UnityLights_01/preview.png" width="64" alt="Krono Unity Lights" /> | **Krono Unity Lights** | `Krono_UnityLights_01` | Analog | 168 KB | [folder](custom/Krono_UnityLights_01/) |
+| 39 | <img src="custom/Krono_PipBoy3000_01/preview.png" width="64" alt="Krono Pip-Boy 3000" /> | **Krono Pip-Boy 3000** | `Krono_PipBoy3000_01` | Analog | 129 KB | [folder](custom/Krono_PipBoy3000_01/) |
 | 40 | <img src="custom/Krono_PipAmber_01/preview.png" width="64" alt="Krono New Vegas Pip" /> | **Krono New Vegas Pip** | `Krono_PipAmber_01` | Classic | 112 KB | [folder](custom/Krono_PipAmber_01/) |
-| 41 | <img src="custom/Krono_VaultDoor_01/preview.png" width="64" alt="Krono Vault 33" /> | **Krono Vault 33** | `Krono_VaultDoor_01` | Analog | 156 KB | [folder](custom/Krono_VaultDoor_01/) |
+| 41 | <img src="custom/Krono_VaultDoor_01/preview.png" width="64" alt="Krono Vault 33" /> | **Krono Vault 33** | `Krono_VaultDoor_01` | Analog | 154 KB | [folder](custom/Krono_VaultDoor_01/) |
 | 42 | <img src="custom/Krono_PowerArmor_01/preview.png" width="64" alt="Krono Power Armor" /> | **Krono Power Armor** | `Krono_PowerArmor_01` | Classic | 122 KB | [folder](custom/Krono_PowerArmor_01/) |
-| 43 | <img src="custom/Krono_NukaCola_01/preview.png" width="64" alt="Krono Nuka-Cola" /> | **Krono Nuka-Cola** | `Krono_NukaCola_01` | Analog | 196 KB | [folder](custom/Krono_NukaCola_01/) |
+| 43 | <img src="custom/Krono_NukaCola_01/preview.png" width="64" alt="Krono Nuka-Cola" /> | **Krono Nuka-Cola** | `Krono_NukaCola_01` | Analog | 194 KB | [folder](custom/Krono_NukaCola_01/) |
 | 44 | <img src="custom/Krono_VaultTec_01/preview.png" width="64" alt="Krono Vault-Tec" /> | **Krono Vault-Tec** | `Krono_VaultTec_01` | Classic | 147 KB | [folder](custom/Krono_VaultTec_01/) |
-| 45 | <img src="custom/Krono_PipRadar_01/preview.png" width="64" alt="Krono Pip-Boy Radar" /> | **Krono Pip-Boy Radar** | `Krono_PipRadar_01` | Analog | 166 KB | [folder](custom/Krono_PipRadar_01/) |
+| 45 | <img src="custom/Krono_PipRadar_01/preview.png" width="64" alt="Krono Pip-Boy Radar" /> | **Krono Pip-Boy Radar** | `Krono_PipRadar_01` | Analog | 165 KB | [folder](custom/Krono_PipRadar_01/) |
 
 ## Stock Watch Faces (112)
 
