@@ -1,13 +1,13 @@
 # Zeblaze Btalk 3 GPS Watch Faces
 
-Archive of **156** watch face entries (**44 custom** + **112 stock**) for the **Zeblaze Btalk 3 GPS** (`466×466`, Actions `ATS3085S` / Creek OS, firmware ID `4058`).
+Archive of **157** watch face entries (**45 custom** + **112 stock**) for the **Zeblaze Btalk 3 GPS** (`466×466`, Actions `ATS3085S` / Creek OS, firmware ID `4058`).
 
 - **Catalog index:** [`catalog.json`](catalog.json)
 - **Folders:**
   - `custom/` — Original watch faces created for Krono
   - `stock/` — Official Zeblaze / Creek stock watch faces
 
-## Custom Watch Faces (44)
+## Custom Watch Faces (45)
 
 | # | Preview | Name | File | Type | Size | Package |
 | ---: | :---: | :--- | :--- | :--- | ---: | :--- |
@@ -49,12 +49,13 @@ Archive of **156** watch face entries (**44 custom** + **112 stock**) for the **
 | 36 | <img src="custom/Krono_NumMono_01/preview.png" width="64" alt="Krono Numerals Mono" /> | **Krono Numerals Mono** | `Krono_NumMono_01` | Analog | 87 KB | [folder](custom/Krono_NumMono_01/) |
 | 37 | <img src="custom/Krono_Typograph_01/preview.png" width="64" alt="Krono Typograph" /> | **Krono Typograph** | `Krono_Typograph_01` | Analog | 110 KB | [folder](custom/Krono_Typograph_01/) |
 | 38 | <img src="custom/Krono_UnityLights_01/preview.png" width="64" alt="Krono Unity Lights" /> | **Krono Unity Lights** | `Krono_UnityLights_01` | Analog | 169 KB | [folder](custom/Krono_UnityLights_01/) |
-| 39 | <img src="custom/Krono_PipBoy3000_01/preview.png" width="64" alt="Krono Pip-Boy 3000" /> | **Krono Pip-Boy 3000** | `Krono_PipBoy3000_01` | Classic | 114 KB | [folder](custom/Krono_PipBoy3000_01/) |
+| 39 | <img src="custom/Krono_PipBoy3000_01/preview.png" width="64" alt="Krono Pip-Boy 3000" /> | **Krono Pip-Boy 3000** | `Krono_PipBoy3000_01` | Classic | 134 KB | [folder](custom/Krono_PipBoy3000_01/) |
 | 40 | <img src="custom/Krono_PipAmber_01/preview.png" width="64" alt="Krono New Vegas Pip" /> | **Krono New Vegas Pip** | `Krono_PipAmber_01` | Classic | 112 KB | [folder](custom/Krono_PipAmber_01/) |
 | 41 | <img src="custom/Krono_VaultDoor_01/preview.png" width="64" alt="Krono Vault 33" /> | **Krono Vault 33** | `Krono_VaultDoor_01` | Analog | 156 KB | [folder](custom/Krono_VaultDoor_01/) |
 | 42 | <img src="custom/Krono_PowerArmor_01/preview.png" width="64" alt="Krono Power Armor" /> | **Krono Power Armor** | `Krono_PowerArmor_01` | Classic | 122 KB | [folder](custom/Krono_PowerArmor_01/) |
 | 43 | <img src="custom/Krono_NukaCola_01/preview.png" width="64" alt="Krono Nuka-Cola" /> | **Krono Nuka-Cola** | `Krono_NukaCola_01` | Analog | 196 KB | [folder](custom/Krono_NukaCola_01/) |
 | 44 | <img src="custom/Krono_VaultTec_01/preview.png" width="64" alt="Krono Vault-Tec" /> | **Krono Vault-Tec** | `Krono_VaultTec_01` | Classic | 147 KB | [folder](custom/Krono_VaultTec_01/) |
+| 45 | <img src="custom/Krono_PipRadar_01/preview.png" width="64" alt="Krono Pip-Boy Radar" /> | **Krono Pip-Boy Radar** | `Krono_PipRadar_01` | Classic | 174 KB | [folder](custom/Krono_PipRadar_01/) |
 
 ## Stock Watch Faces (112)
 

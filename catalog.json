@@ -612,7 +612,7 @@
     "name": "Krono Pip-Boy 3000",
     "fileName": "Krono_PipBoy3000_01",
     "type": 1,
-    "packageSize": 114,
+    "packageSize": 134,
     "dialVersion": "1",
     "category": "custom",
     "folder": "custom/Krono_PipBoy3000_01",
@@ -620,7 +620,7 @@
     "author": "Krono",
     "hasZip": true,
     "hasPreview": true,
-    "zipBytes": 117061,
+    "zipBytes": 137542,
     "error": null
   },
   {
@@ -701,6 +701,22 @@
     "hasZip": true,
     "hasPreview": true,
     "zipBytes": 151129,
+    "error": null
+  },
+  {
+    "id": "custom-krono-pipradar-01",
+    "name": "Krono Pip-Boy Radar",
+    "fileName": "Krono_PipRadar_01",
+    "type": 1,
+    "packageSize": 174,
+    "dialVersion": "1",
+    "category": "custom",
+    "folder": "custom/Krono_PipRadar_01",
+    "zipFile": "Krono_PipRadar_01.zip",
+    "author": "Krono",
+    "hasZip": true,
+    "hasPreview": true,
+    "zipBytes": 178478,
     "error": null
   },
   {
